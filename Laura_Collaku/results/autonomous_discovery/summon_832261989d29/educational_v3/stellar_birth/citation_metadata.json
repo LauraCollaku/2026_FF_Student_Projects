@@ -1,0 +1,196 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+        "doi": "10.1093/mnras/stad872",
+        "bibcode": "2023MNRAS.521.5232W",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T3001",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "10.2.2 The Interaction of Shocks with Molecular Clouds",
+      "pdf_page": 281,
+      "search_topic": "molecular clouds"
+    },
+    {
+      "source_id": "T3002",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "10.2 Interaction with Molecular Clouds",
+      "pdf_page": 278,
+      "search_topic": "molecular clouds"
+    },
+    {
+      "source_id": "T3003",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 4.1 Interstellar Molecules and Their Prebiotic Potential\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 178,
+      "search_topic": "molecular clouds"
+    },
+    {
+      "source_id": "T3004",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 7: Gas and Dust",
+      "pdf_page": 89,
+      "search_topic": "molecular clouds"
+    },
+    {
+      "source_id": "T3005",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "22.2 Cooling by Molecular Emission",
+      "pdf_page": 179,
+      "search_topic": "molecular clouds"
+    },
+    {
+      "source_id": "T3006",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 228,
+      "search_topic": "gravitational collapse and Jeans instability"
+    },
+    {
+      "source_id": "T3007",
+      "book_id": "4c54468c1a18f9f9e6dd22a0bd86917a1d2fb420f5fb34853a436f66852d711d",
+      "book_title": "Fundamentals of Neutrino Physics and Astrophysi",
+      "author": "Not recorded",
+      "section_title": "17.7 Large-scale structure formation",
+      "pdf_page": 622,
+      "search_topic": "gravitational collapse and Jeans instability"
+    },
+    {
+      "source_id": "T3008",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "9.3.2 Supersonic Turbulence",
+      "pdf_page": 449,
+      "search_topic": "gravitational collapse and Jeans instability"
+    },
+    {
+      "source_id": "T3009",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "4.1.2 Isentropic and Isocurvature Initial Conditions",
+      "pdf_page": 189,
+      "search_topic": "gravitational collapse and Jeans instability"
+    },
+    {
+      "source_id": "T3010",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "5.5.4 Landau Damping",
+      "pdf_page": 275,
+      "search_topic": "gravitational collapse and Jeans instability"
+    },
+    {
+      "source_id": "T3011",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "9.4.1 The Formation of Low-Mass Stars",
+      "pdf_page": 452,
+      "search_topic": "protostellar accretion"
+    },
+    {
+      "source_id": "T3012",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "11.8.3 Indirect Observational Testing",
+      "pdf_page": 453,
+      "search_topic": "protostellar accretion"
+    },
+    {
+      "source_id": "T3013",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "9.5 Empirical Star-Formation Laws",
+      "pdf_page": 455,
+      "search_topic": "protostellar accretion"
+    },
+    {
+      "source_id": "T3014",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "10.5.1 Unified Model of Solar and Stellar Flares: Emission Measure—Temperature Diagram",
+      "pdf_page": 407,
+      "search_topic": "protostellar accretion"
+    },
+    {
+      "source_id": "T3015",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "9.3.3 Self-Regulation",
+      "pdf_page": 450,
+      "search_topic": "protostellar accretion"
+    }
+  ],
+  "textbook_passages": []
+}

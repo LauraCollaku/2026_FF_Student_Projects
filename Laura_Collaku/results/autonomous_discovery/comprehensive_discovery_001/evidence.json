@@ -1,0 +1,155 @@
+{
+  "selection": {
+    "main_id": "V* RU UMi",
+    "simbad_oid": 11673387,
+    "archive_type": "EB*",
+    "ra_deg": 204.73673050351996,
+    "dec_deg": 69.80310282126,
+    "reference_count": 96,
+    "selection_method": "random_sky_region_and_candidate",
+    "catalogue_aliases": [
+      "TIC 153991851",
+      "Gaia DR3 1686621699950649344",
+      "TYC 4402-504-1",
+      "[GGM2006]   966749",
+      "2MASS J13385680+6948111",
+      "BD+70   751",
+      "SV* BV   343",
+      "V* RU UMi",
+      "Gaia DR1 1686621699950649344",
+      "Gaia DR2 1686621699950649344"
+    ],
+    "source_server": "simbad.idia.ac.za",
+    "archive_profile": {
+      "oid": 11673387,
+      "main_id": "V* RU UMi",
+      "otype": "EB*",
+      "ra": 204.73673050351996,
+      "dec": 69.80310282126,
+      "coo_err_maj": 0.012500000186264515,
+      "coo_err_min": 0.012400000356137753,
+      "coo_err_angle": 90,
+      "coo_wavelength": "O",
+      "coo_bibcode": "2020yCat.1350....0G",
+      "sp_type": "A2",
+      "sp_bibcode": "",
+      "plx_value": 3.5336,
+      "plx_err": 0.014399999752640724,
+      "plx_bibcode": "2020yCat.1350....0G"
+    }
+  },
+  "submission_snapshot": true,
+  "scientifically_verified": false,
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "A long-term photometric study of the near-contact binary RU Ursae  Minoris.",
+        "doi": "10.1086/589976",
+        "bibcode": "2008PASP..120..720L",
+        "year": "2008",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "The near-contact binary RU Ursae Minoris.",
+        "doi": "10.1093/pasj/58.2.361",
+        "bibcode": "2006PASJ...58..361Z",
+        "year": "2006",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "A Photometric study of the near-contact system RU Ursae Minoris.",
+        "doi": "10.1051/0004-6361:20010178",
+        "bibcode": "2001A&A...369..960M",
+        "year": "2001",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Detection of Semidetached Eclipsing Binaries from TESS.",
+        "doi": "10.3847/1538-3881/adb846",
+        "bibcode": "2025AJ....169..202D",
+        "year": "2025",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "Detection of Contact Binary Candidates Observed By TESS Using the Autoencoder Neural Network.",
+        "doi": "10.3847/1538-3881/ad3048",
+        "bibcode": "2024AJ....167..192D",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "TESS Eclipsing Binary stars. I. Short-cadence observations of 4584 eclipsing binaries in sectors 1-26.",
+        "doi": "10.3847/1538-4365/ac324a",
+        "bibcode": "2022ApJS..258...16P",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P8",
+      "publication": {
+        "title": "Evolutionary inference and statistical constraints on Algols including SD2-type near contact binaries.",
+        "doi": "10.1093/mnras/stac037",
+        "bibcode": "2022MNRAS.511..488W",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "HT Lyn and IR Lyn: Two Semi-detached-type Near-contact Binaries with Stable Orbital Period.",
+        "doi": "10.1088/1674-4527/ac93d4",
+        "bibcode": "2022RAA....22k5015M",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P10",
+      "publication": {
+        "title": "Semidetached double-lined eclipsing binaries: Stellar parameters and rare classes.",
+        "doi": "10.1093/mnras/stz3363",
+        "bibcode": "2020MNRAS.491.5489M",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ]
+}

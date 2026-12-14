@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P1",
+    "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+    "doi": "10.3847/2515-5172/ad25eb",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P2",
+    "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+    "doi": "10.1093/mnras/stt416",
+    "has_abstract": true,
+    "has_excerpts": true
+  },
+  {
+    "id": "P3",
+    "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+    "doi": "10.3847/1538-3881/ad4d56",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P4",
+    "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+    "doi": "10.1093/mnras/stad872",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P5",
+    "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+    "doi": "10.1051/0004-6361/202245330",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P6",
+    "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+    "doi": "10.1093/mnras/stab3119",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P7",
+    "title": "Spectroscopic study of five SB1 stars with CP components.",
+    "doi": "10.1093/mnras/stac1723",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P8",
+    "title": "Revisiting bright δ Scuti stars and their period-luminosity relation with TESS and Gaia DR3.",
+    "doi": "10.1093/mnras/stac2132",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P9",
+    "title": "Gaia Early Data Release 3. The Gaia Catalogue of Nearby Stars.",
+    "doi": "10.1051/0004-6361/202039498",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P10",
+    "title": "The Hipparcos-Gaia Catalog of Accelerations: Gaia EDR3 edition.",
+    "doi": "10.3847/1538-4365/abf93c",
+    "has_abstract": true,
+    "has_excerpts": false
+  }
+]

@@ -1,0 +1,265 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+        "doi": "10.1093/mnras/stab3119",
+        "bibcode": "2022MNRAS.509.1912O",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Spectroscopic study of five SB1 stars with CP components.",
+        "doi": "10.1093/mnras/stac1723",
+        "bibcode": "2022MNRAS.515.4350C",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "Gaia Early Data Release 3. The Gaia Catalogue of Nearby Stars.",
+        "doi": "10.1051/0004-6361/202039498",
+        "bibcode": "2021A&A...649A...6G",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T2001",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "9. Bending of Light by Gravity",
+      "pdf_page": 209,
+      "search_topic": "Newtonian gravitation"
+    },
+    {
+      "source_id": "T2002",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 47,
+      "search_topic": "Newtonian gravitation"
+    },
+    {
+      "source_id": "T2003",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "A1.5 Newtonian Limit",
+      "pdf_page": 769,
+      "search_topic": "Newtonian gravitation"
+    },
+    {
+      "source_id": "T2004",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "10. Relativity",
+      "pdf_page": 284,
+      "search_topic": "Newtonian gravitation"
+    },
+    {
+      "source_id": "T2005",
+      "book_id": "7397c733c44846ddc2b63f1df057ca4e2f0aff15e98577bfaf120b0ceaa73544",
+      "book_title": "Dark Energy: Theory and Observations",
+      "author": "Luca Amendola, Shinji Tsujikawa",
+      "section_title": "4.2 The Newtonian gauge",
+      "pdf_page": 59,
+      "search_topic": "Newtonian gravitation"
+    },
+    {
+      "source_id": "T2006",
+      "book_id": "2cde7c9c86f56b5e6cfa075b6bab1dc6c2d1ec3f551ebabc9cf9392806e35d3e",
+      "book_title": "The Magnetic Solar System",
+      "author": "Not recorded",
+      "section_title": "1.1 Properties of the Solar System",
+      "pdf_page": 39,
+      "search_topic": "centre of mass"
+    },
+    {
+      "source_id": "T2007",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "2. Collapse of the Solar Nebula",
+      "pdf_page": 47,
+      "search_topic": "centre of mass"
+    },
+    {
+      "source_id": "T2008",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "18. The Dark Side",
+      "pdf_page": 304,
+      "search_topic": "centre of mass"
+    },
+    {
+      "source_id": "T2009",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "3.3 The Spatial Distribution of Known Galactic SupernovaRemnants",
+      "pdf_page": 66,
+      "search_topic": "centre of mass"
+    },
+    {
+      "source_id": "T2010",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 437,
+      "search_topic": "centre of mass"
+    },
+    {
+      "source_id": "T2011",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "1. Attraction at a Distance",
+      "pdf_page": 28,
+      "search_topic": "Kepler laws and orbital energy"
+    },
+    {
+      "source_id": "T2012",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "1.1.1 Method: The Third Kepler Law",
+      "pdf_page": 16,
+      "search_topic": "Kepler laws and orbital energy"
+    },
+    {
+      "source_id": "T2013",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.2 Spectroscopic Binaries",
+      "pdf_page": 77,
+      "search_topic": "Kepler laws and orbital energy"
+    },
+    {
+      "source_id": "T2014",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "3. Gravitational One-Body Problem",
+      "pdf_page": 78,
+      "search_topic": "Kepler laws and orbital energy"
+    },
+    {
+      "source_id": "T2015",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "4. Gravitational Two-Body Problem",
+      "pdf_page": 104,
+      "search_topic": "Kepler laws and orbital energy"
+    },
+    {
+      "source_id": "T2016",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "7.5.4 Angular Momentum",
+      "pdf_page": 383,
+      "search_topic": "angular momentum"
+    },
+    {
+      "source_id": "T2017",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "22.5 Angular Momentum Conservation and Disk Formation",
+      "pdf_page": 183,
+      "search_topic": "angular momentum"
+    },
+    {
+      "source_id": "T2018",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "7.1.1 Transport of Angular Momentum in a Nutshell",
+      "pdf_page": 151,
+      "search_topic": "angular momentum"
+    },
+    {
+      "source_id": "T2020",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "2. Collapse of the Solar Nebula",
+      "pdf_page": 40,
+      "search_topic": "angular momentum"
+    }
+  ],
+  "textbook_passages": []
+}

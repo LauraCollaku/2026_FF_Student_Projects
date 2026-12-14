@@ -1,0 +1,256 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+        "doi": "10.1093/mnras/stab3119",
+        "bibcode": "2022MNRAS.509.1912O",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Spectroscopic study of five SB1 stars with CP components.",
+        "doi": "10.1093/mnras/stac1723",
+        "bibcode": "2022MNRAS.515.4350C",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "Gaia Early Data Release 3. The Gaia Catalogue of Nearby Stars.",
+        "doi": "10.1051/0004-6361/202039498",
+        "bibcode": "2021A&A...649A...6G",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T7001",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "1.5.1 Planck's Radiation Law",
+      "pdf_page": 24,
+      "search_topic": "thermal radiation and Planck law"
+    },
+    {
+      "source_id": "T7002",
+      "book_id": "76b8263dcda5db0ece7d4504885b97445033df5699f770fb1c5d58382d991fcf",
+      "book_title": "Waves, Particles and Fields",
+      "author": "Anthony C. Fischer-Cripps;",
+      "section_title": "5.6.4 Planck’s Radiation Law",
+      "pdf_page": 97,
+      "search_topic": "thermal radiation and Planck law"
+    },
+    {
+      "source_id": "T7003",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "7.3.1 Dust Emission",
+      "pdf_page": 193,
+      "search_topic": "thermal radiation and Planck law"
+    },
+    {
+      "source_id": "T7004",
+      "book_id": "76b8263dcda5db0ece7d4504885b97445033df5699f770fb1c5d58382d991fcf",
+      "book_title": "Waves, Particles and Fields",
+      "author": "Anthony C. Fischer-Cripps;",
+      "section_title": "5.6.6 Stefan–Boltzmann Radiation Law",
+      "pdf_page": 99,
+      "search_topic": "thermal radiation and Planck law"
+    },
+    {
+      "source_id": "T7005",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "3.2.1 Sunspots",
+      "pdf_page": 72,
+      "search_topic": "thermal radiation and Planck law"
+    },
+    {
+      "source_id": "T7006",
+      "book_id": "4c54468c1a18f9f9e6dd22a0bd86917a1d2fb420f5fb34853a436f66852d711d",
+      "book_title": "Fundamentals of Neutrino Physics and Astrophysi",
+      "author": "Not recorded",
+      "section_title": "8.3 Size of neutrino wave packets",
+      "pdf_page": 329,
+      "search_topic": "atomic transitions and spectral lines"
+    },
+    {
+      "source_id": "T7007",
+      "book_id": "ecd97fcbcfc1110dbfe72f4856167a82b44f4763f9dd3f975141ef4b4fb7ddc3",
+      "book_title": "978-981-99-1759-4",
+      "author": "Not recorded",
+      "section_title": "1.15.2 Explicit Formulae for the Stokes Parameters of the Scattered Radiation in Magnetic-Dipole Transitions",
+      "pdf_page": 122,
+      "search_topic": "atomic transitions and spectral lines"
+    },
+    {
+      "source_id": "T7008",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "13.5.1 The Einstein Coefficients and Oscillator Strength",
+      "pdf_page": 426,
+      "search_topic": "atomic transitions and spectral lines"
+    },
+    {
+      "source_id": "T7009",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "21.4 HII Regions",
+      "pdf_page": 174,
+      "search_topic": "atomic transitions and spectral lines"
+    },
+    {
+      "source_id": "T7010",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "The Helium Triplet",
+      "pdf_page": 455,
+      "search_topic": "atomic transitions and spectral lines"
+    },
+    {
+      "source_id": "T7011",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "2.1.2 Spectroscopy",
+      "pdf_page": 52,
+      "search_topic": "Doppler effect and spectroscopy"
+    },
+    {
+      "source_id": "T7012",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "13. Alien Worlds",
+      "pdf_page": 213,
+      "search_topic": "Doppler effect and spectroscopy"
+    },
+    {
+      "source_id": "T7013",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "12. Great Sky River",
+      "pdf_page": 209,
+      "search_topic": "Doppler effect and spectroscopy"
+    },
+    {
+      "source_id": "T7014",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "16.5.3 Doppler Parameter",
+      "pdf_page": 739,
+      "search_topic": "Doppler effect and spectroscopy"
+    },
+    {
+      "source_id": "T7015",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "4.3.5 Post-shock Electron-Ion Temperature Equilibration",
+      "pdf_page": 92,
+      "search_topic": "Doppler effect and spectroscopy"
+    },
+    {
+      "source_id": "T7016",
+      "book_id": "ecd97fcbcfc1110dbfe72f4856167a82b44f4763f9dd3f975141ef4b4fb7ddc3",
+      "book_title": "978-981-99-1759-4",
+      "author": "Not recorded",
+      "section_title": "1.5.2 Formal Solutions of Polarized Radiative Transfer Without Scattering",
+      "pdf_page": 44,
+      "search_topic": "radiative transfer and extinction"
+    },
+    {
+      "source_id": "T7017",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "Collisional Excitation",
+      "pdf_page": 446,
+      "search_topic": "radiative transfer and extinction"
+    },
+    {
+      "source_id": "T7018",
+      "book_id": "ecd97fcbcfc1110dbfe72f4856167a82b44f4763f9dd3f975141ef4b4fb7ddc3",
+      "book_title": "978-981-99-1759-4",
+      "author": "Not recorded",
+      "section_title": "1.1 General Radiative Transfer of Light",
+      "pdf_page": 16,
+      "search_topic": "radiative transfer and extinction"
+    }
+  ],
+  "textbook_passages": []
+}

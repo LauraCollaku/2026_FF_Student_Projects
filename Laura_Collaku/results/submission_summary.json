@@ -1,0 +1,29 @@
+[
+  {
+    "run": "comprehensive_discovery_001",
+    "object": "V* RU UMi",
+    "archive_type": "EB*",
+    "planned": 11,
+    "v3": 0,
+    "legacy": 4,
+    "words": 18223
+  },
+  {
+    "run": "summon_82b7b456d990",
+    "object": "NGC  7789   875",
+    "archive_type": "HB*",
+    "planned": 11,
+    "v3": 2,
+    "legacy": 0,
+    "words": 2215
+  },
+  {
+    "run": "summon_832261989d29",
+    "object": "*   2 Hya",
+    "archive_type": "EB*",
+    "planned": 10,
+    "v3": 10,
+    "legacy": 0,
+    "words": 15801
+  }
+]

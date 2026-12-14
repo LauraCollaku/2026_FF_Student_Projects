@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P1",
+    "title": "A long-term photometric study of the near-contact binary RU Ursae  Minoris.",
+    "doi": "10.1086/589976",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P2",
+    "title": "The near-contact binary RU Ursae Minoris.",
+    "doi": "10.1093/pasj/58.2.361",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P3",
+    "title": "A Photometric study of the near-contact system RU Ursae Minoris.",
+    "doi": "10.1051/0004-6361:20010178",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P4",
+    "title": "Detection of Semidetached Eclipsing Binaries from TESS.",
+    "doi": "10.3847/1538-3881/adb846",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P5",
+    "title": "Detection of Contact Binary Candidates Observed By TESS Using the Autoencoder Neural Network.",
+    "doi": "10.3847/1538-3881/ad3048",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P6",
+    "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+    "doi": "10.1051/0004-6361/202245330",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P7",
+    "title": "TESS Eclipsing Binary stars. I. Short-cadence observations of 4584 eclipsing binaries in sectors 1-26.",
+    "doi": "10.3847/1538-4365/ac324a",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P8",
+    "title": "Evolutionary inference and statistical constraints on Algols including SD2-type near contact binaries.",
+    "doi": "10.1093/mnras/stac037",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P9",
+    "title": "HT Lyn and IR Lyn: Two Semi-detached-type Near-contact Binaries with Stable Orbital Period.",
+    "doi": "10.1088/1674-4527/ac93d4",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P10",
+    "title": "Semidetached double-lined eclipsing binaries: Stellar parameters and rare classes.",
+    "doi": "10.1093/mnras/stz3363",
+    "has_abstract": true,
+    "has_excerpts": false
+  }
+]

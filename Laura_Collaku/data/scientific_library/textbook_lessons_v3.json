@@ -1,0 +1,1090 @@
+{
+  "version": "3.0.0",
+  "lessons": [
+    {
+      "lesson_id": "thermal_radiation",
+      "title": "Thermal radiation and stellar spectra",
+      "keywords": [
+        "blackbody",
+        "planck",
+        "temperature",
+        "radiation",
+        "spectrum",
+        "thermal"
+      ],
+      "disciplines": [
+        "radiation_physics",
+        "statistical_mechanics"
+      ],
+      "beginner": "Matter emits electromagnetic radiation because of its thermal energy. An ideal blackbody has a spectrum determined entirely by its temperature.",
+      "intermediate": "Planck radiation describes the distribution of emitted energy across frequency. Increasing temperature increases the total emitted flux and shifts the spectral peak toward higher frequencies.",
+      "advanced": "Counting electromagnetic modes in a cavity gives a density of states proportional to frequency squared. Multiplying by the mean photon energy from Bose-Einstein statistics and converting energy density to radiance gives Planck's law.",
+      "equations": [
+        "B_nu = (2*h*nu^3/c^2)/(exp(h*nu/(k_B*T))-1)",
+        "F = sigma*T^4",
+        "lambda_max*T = b"
+      ],
+      "limitations": "Real stellar atmospheres exhibit absorption lines and departures from ideal blackbody emission.",
+      "exercise": "By what factor does bolometric surface flux increase when temperature doubles?",
+      "solution": "2^4 = 16.",
+      "references": [
+        {
+          "source_id": "waves_particles_fields",
+          "locator": "Sections 5.2–5.6, printed pp. 71–87"
+        },
+        {
+          "source_id": "morison_astronomy",
+          "locator": "Section 2.2.3, printed p. 46"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "atomic_spectroscopy",
+      "title": "Atomic energy levels and spectroscopy",
+      "keywords": [
+        "hydrogen",
+        "spectrum",
+        "spectroscopy",
+        "photon",
+        "atomic",
+        "balmer",
+        "emission"
+      ],
+      "disciplines": [
+        "atomic_physics",
+        "quantum_mechanics",
+        "optics_photonics"
+      ],
+      "beginner": "Atoms absorb and emit light at characteristic wavelengths because their electrons occupy quantized energy states.",
+      "intermediate": "A downward electronic transition releases a photon whose energy equals the difference between the initial and final atomic states.",
+      "advanced": "For an ideal hydrogen atom, bound-state energies scale as the inverse square of the principal quantum number. Combining the difference of these energies with the photon energy relation produces the Rydberg wavelength formula.",
+      "equations": [
+        "E_n = -13.6 eV/n^2",
+        "E_photon = h*nu = h*c/lambda",
+        "1/lambda = R_H*(1/n_f^2 - 1/n_i^2)"
+      ],
+      "limitations": "The elementary hydrogen model neglects fine structure, external fields and detailed radiative transfer effects.",
+      "exercise": "Calculate the approximate photon energy for a hydrogen transition from n=3 to n=2.",
+      "solution": "13.6*(1/4 - 1/9) = 1.889 eV.",
+      "references": [
+        {
+          "source_id": "understanding_universe",
+          "locator": "Chapter 3, printed pp. 25–34"
+        },
+        {
+          "source_id": "waves_particles_fields",
+          "locator": "Sections 6.3–6.5, printed pp. 90–94"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "stellar_fusion",
+      "title": "Nuclear fusion and stellar energy",
+      "keywords": [
+        "star",
+        "stellar",
+        "fusion",
+        "nuclear",
+        "sun",
+        "energy",
+        "proton"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "nuclear_physics"
+      ],
+      "beginner": "Stars obtain much of their energy by combining lighter atomic nuclei into more tightly bound nuclei.",
+      "intermediate": "The difference between initial and final rest masses determines the energy released in an exothermic nuclear reaction.",
+      "advanced": "Fusion rates depend on temperature, density, nuclear cross sections and quantum tunnelling through electrostatic potential barriers. Different reaction networks dominate in different stellar environments.",
+      "equations": [
+        "Q = (m_initial - m_final)*c^2",
+        "E = m*c^2"
+      ],
+      "limitations": "The dominant reaction network and stellar lifetime depend on mass, composition and evolutionary state.",
+      "exercise": "Calculate the energy corresponding to a mass difference of 1e-6 kg.",
+      "solution": "Approximately 8.99e10 J.",
+      "references": [
+        {
+          "source_id": "morison_astronomy",
+          "locator": "Sections 2.3–2.3.1, printed pp. 50–53"
+        },
+        {
+          "source_id": "understanding_universe",
+          "locator": "Section 6.7, printed p. 60"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "neutrino_oscillation",
+      "title": "Neutrinos and flavour oscillation",
+      "keywords": [
+        "neutrino",
+        "oscillation",
+        "particle",
+        "supernova",
+        "solar",
+        "flavour"
+      ],
+      "disciplines": [
+        "particle_physics",
+        "astroparticle_physics"
+      ],
+      "beginner": "Neutrinos are elementary particles that interact very weakly with ordinary matter.",
+      "intermediate": "Neutrinos produced with one flavour can later be detected with another flavour. This is possible because flavour states are superpositions of mass eigenstates.",
+      "advanced": "Different mass eigenstates acquire different quantum phases during propagation. Their interference produces an oscillatory flavour-conversion probability.",
+      "equations": [
+        "P = sin^2(2*theta)*sin^2(1.267*dm2*L/E)",
+        "Units: dm2 in eV^2, L in km, E in GeV"
+      ],
+      "limitations": "This expression assumes two-flavour vacuum oscillation and relativistic neutrinos. Matter effects and full three-flavour mixing require more complete models.",
+      "exercise": "Can flavour oscillation occur in this model when the mass-squared difference is zero?",
+      "solution": "No. The oscillatory phase vanishes.",
+      "references": [
+        {
+          "source_id": "neutrino_astrophysics",
+          "locator": "Preface: oscillations and astrophysical sources"
+        },
+        {
+          "source_id": "neutrino",
+          "locator": "Foreword and solar neutrino chapters"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "orbital_mechanics",
+      "title": "Gravitational orbital mechanics",
+      "keywords": [
+        "orbit",
+        "orbital",
+        "gravity",
+        "kepler",
+        "planet",
+        "comet",
+        "binary"
+      ],
+      "disciplines": [
+        "classical_mechanics"
+      ],
+      "beginner": "Orbiting bodies continually accelerate under gravity rather than moving in straight lines.",
+      "intermediate": "Newtonian gravity and conservation of angular momentum determine two-body orbital trajectories.",
+      "advanced": "Equating gravitational acceleration and centripetal acceleration for a circular relative orbit gives Kepler's third law. For bound elliptical two-body orbits the radius is replaced by the semimajor axis.",
+      "equations": [
+        "F = G*M*m/r^2",
+        "P^2 = 4*pi^2*a^3/(G*(M+m))"
+      ],
+      "limitations": "An isolated Newtonian two-body model does not include relativistic effects or perturbations from other bodies.",
+      "exercise": "At fixed total mass, how does orbital period change if semimajor axis quadruples?",
+      "solution": "The period increases by a factor of 8.",
+      "references": [
+        {
+          "source_id": "morison_astronomy",
+          "locator": "Sections 1.7–1.9, printed pp. 16–30"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "magnetic_reconnection",
+      "title": "Magnetic reconnection in astrophysical plasma",
+      "keywords": [
+        "plasma",
+        "magnetic",
+        "reconnection",
+        "flare",
+        "mhd",
+        "accretion",
+        "jet"
+      ],
+      "disciplines": [
+        "plasma_physics",
+        "electromagnetism"
+      ],
+      "beginner": "Ionized gases interact strongly with electric and magnetic fields. Changes in magnetic configuration can release energy.",
+      "intermediate": "Magnetic reconnection changes magnetic connectivity and can transfer magnetic energy into heating, motion and accelerated particles.",
+      "advanced": "Ideal magnetohydrodynamics preserves magnetic flux through material surfaces under suitable conditions. Nonideal effects permit this constraint to break down, allowing reconnection.",
+      "equations": [
+        "u_B = B^2/(2*mu_0)",
+        "v_A = B/sqrt(mu_0*rho)"
+      ],
+      "limitations": "Reconnection rates and particle acceleration depend on plasma conditions and the adopted model. The equations above are nonrelativistic SI relations.",
+      "exercise": "What happens to magnetic energy density when magnetic field strength doubles?",
+      "solution": "It increases by a factor of four.",
+      "references": [
+        {
+          "source_id": "magnetic_reconnection",
+          "locator": "Preface: MHD and collisionless reconnection"
+        },
+        {
+          "source_id": "solar_eruptions",
+          "locator": "Preface: free magnetic energy"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "solar_rotation",
+      "title": "Differential rotation of stars",
+      "keywords": [
+        "sun",
+        "solar",
+        "rotation",
+        "latitude",
+        "angular",
+        "stellar",
+        "dynamo"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "fluid_dynamics"
+      ],
+      "beginner": "Unlike a rigid solid body, the solar surface rotates at different rates at different latitudes.",
+      "intermediate": "Rotation can be described using angular velocity and an empirical dependence on latitude.",
+      "advanced": "Differential rotation is connected to angular momentum transport, convection and magnetic dynamo processes. Empirical rotation profiles constrain theoretical models.",
+      "equations": [
+        "Omega(theta) = A + B*sin(theta)^2 + C*sin(theta)^4",
+        "P = 2*pi/Omega"
+      ],
+      "limitations": "Here theta is latitude and A, B and C are fitted angular-velocity coefficients. Solar coefficients must not be assigned automatically to other stars.",
+      "exercise": "If angular velocity decreases, what happens to rotation period?",
+      "solution": "The rotation period increases.",
+      "references": [
+        {
+          "source_id": "solar_rotation",
+          "locator": "Preface: latitude-dependent rotation"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "zeeman_effect",
+      "title": "Magnetic spectroscopy and the Zeeman effect",
+      "keywords": [
+        "zeeman",
+        "magnetic",
+        "spectroscopy",
+        "polarization",
+        "atomic",
+        "splitting"
+      ],
+      "disciplines": [
+        "atomic_physics",
+        "optics_photonics"
+      ],
+      "beginner": "Magnetic fields can split atomic spectral lines, allowing astronomers to investigate magnetism remotely.",
+      "intermediate": "An external magnetic field changes atomic energy levels according to the magnetic moment of the state.",
+      "advanced": "In the weak-field linear Zeeman regime, the first-order energy displacement is proportional to the magnetic field, Lande factor and magnetic quantum number.",
+      "equations": [
+        "Delta_E = g_J*mu_B*m_J*B",
+        "Delta_nu = Delta_E_transition/h"
+      ],
+      "limitations": "Observable splitting depends on both transition levels, selection rules, polarization and field geometry.",
+      "exercise": "How does weak-field energy splitting change when magnetic field doubles?",
+      "solution": "It doubles within the linear regime.",
+      "references": [
+        {
+          "source_id": "solar_magnetism",
+          "locator": "Introduction: Zeeman effect and polarized magnetic-field measurements"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "galactic_dynamics",
+      "title": "Galaxy dynamics and dark matter",
+      "keywords": [
+        "galaxy",
+        "galactic",
+        "rotation",
+        "halo",
+        "dark matter",
+        "mass",
+        "andromeda"
+      ],
+      "disciplines": [
+        "galactic_astrophysics",
+        "classical_mechanics"
+      ],
+      "beginner": "Stars and gas orbit within the combined gravitational field of a galaxy's matter.",
+      "intermediate": "Orbital velocity provides information about the gravitational mass distribution.",
+      "advanced": "For a circular orbit in a spherical mass distribution, balancing centripetal acceleration and gravity relates orbital speed to enclosed mass. A flat rotation curve then implies enclosed mass growing approximately linearly with radius.",
+      "equations": [
+        "v_c^2 = G*M_enclosed/r",
+        "M_enclosed = r*v_c^2/G"
+      ],
+      "limitations": "Real galaxies are not generally spherical. Disc geometry, pressure support and other effects require more sophisticated modelling.",
+      "exercise": "For constant circular velocity, how does enclosed mass scale with radius in this model?",
+      "solution": "It is proportional to radius.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Chapters 1–2: formation and observations"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "cosmic_expansion",
+      "title": "Expansion and evolution of the universe",
+      "keywords": [
+        "cosmology",
+        "expansion",
+        "redshift",
+        "hubble",
+        "friedmann",
+        "universe"
+      ],
+      "disciplines": [
+        "cosmology",
+        "general_relativity"
+      ],
+      "beginner": "On sufficiently large scales, the universe evolves through changes in its cosmological scale factor.",
+      "intermediate": "Cosmological redshift measures the stretching of light wavelengths associated with the change in scale factor.",
+      "advanced": "The Friedmann equations relate the expansion rate of a homogeneous and isotropic universe to its energy content and spatial curvature.",
+      "equations": [
+        "1+z = a_observer/a_emitter",
+        "H = a_dot/a",
+        "H^2/H0^2 = Omega_r/a^4 + Omega_m/a^3 + Omega_k/a^2 + Omega_Lambda"
+      ],
+      "limitations": "The last equation assumes the present scale factor is one and a cosmological-constant dark energy component.",
+      "exercise": "At redshift z=3, what was the scale factor relative to its present value?",
+      "solution": "a = 1/(1+3) = 0.25.",
+      "references": [
+        {
+          "source_id": "modern_cosmology",
+          "locator": "Chapter 2, printed pp. 21–53"
+        },
+        {
+          "source_id": "coles_cosmology",
+          "locator": "Sections 1.4–1.13, printed pp. 13–29"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "interstellar_chemistry",
+      "title": "Interstellar molecules and prebiotic chemistry",
+      "keywords": [
+        "molecule",
+        "nebula",
+        "chemistry",
+        "organic",
+        "astrobiology",
+        "comet",
+        "dust"
+      ],
+      "disciplines": [
+        "astrochemistry",
+        "astrobiology"
+      ],
+      "beginner": "Astronomical environments contain atoms, molecules and dust grains. Some environments support complex organic chemistry.",
+      "intermediate": "Molecular rotational and vibrational transitions produce characteristic spectra that can reveal chemical composition.",
+      "advanced": "For an ideal rigid diatomic rotor, rotational energies depend on molecular moment of inertia and rotational angular momentum.",
+      "equations": [
+        "E_J = hbar^2*J*(J+1)/(2*I)",
+        "I = reduced_mass*bond_length^2"
+      ],
+      "limitations": "Molecular detection does not by itself establish the existence of biological life. Real molecules may require nonrigid models.",
+      "exercise": "How does rotational energy spacing change if moment of inertia increases?",
+      "solution": "The spacing decreases.",
+      "references": [
+        {
+          "source_id": "astrobiology",
+          "locator": "Chapters 4.1–4.3, printed pp. 147–177"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "cosmic_fate",
+      "title": "Possible ultimate fates of the universe",
+      "keywords": [
+        "heat death",
+        "big rip",
+        "vacuum decay",
+        "entropy",
+        "cosmology",
+        "fate",
+        "dark energy"
+      ],
+      "disciplines": [
+        "cosmology",
+        "thermodynamics"
+      ],
+      "beginner": "The long-term future of the universe depends on its physical contents and how they evolve.",
+      "intermediate": "Dark energy models influence whether cosmic expansion continues accelerating and how the universe evolves at late times.",
+      "advanced": "For a homogeneous, separately conserved fluid with constant equation-of-state parameter w, the cosmological continuity equation determines how its energy density scales with expansion.",
+      "equations": [
+        "p = w*rho*c^2",
+        "rho = rho0*a^(-3*(1+w))"
+      ],
+      "limitations": "Here rho is mass-equivalent energy density. Different cosmic fate scenarios depend on different assumptions. None is an observed future event.",
+      "exercise": "How does density change with scale factor for a cosmological constant, w=-1?",
+      "solution": "It remains constant.",
+      "references": [
+        {
+          "source_id": "end_of_everything",
+          "locator": "Chapters 3–7: possible cosmic futures"
+        },
+        {
+          "source_id": "dark_energy",
+          "locator": "Part I: theoretical dark energy models"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "galaxy_formation_physics",
+      "title": "Physical mechanisms of galaxy formation",
+      "keywords": [
+        "galaxy",
+        "formation",
+        "collapse",
+        "cooling",
+        "halo"
+      ],
+      "disciplines": [
+        "galactic_astrophysics",
+        "cosmology",
+        "fluid_dynamics"
+      ],
+      "beginner": "Galaxies develop through the gravitational assembly of matter. Dark matter provides gravitational potential wells into which ordinary matter can accumulate.",
+      "intermediate": "Gas entering a gravitational potential can be compressed and heated. Radiative cooling removes thermal energy, allowing gas to lose pressure support and become more concentrated. Angular momentum can prevent direct radial collapse and support rotating structures.",
+      "advanced": "Comparing cooling and gravitational timescales helps determine the behaviour of gas. For a monatomic ideal gas, thermal energy density is 3*n*k_B*T/2. If optically thin radiative losses per volume are represented by n_e*n_i*Lambda(T), their ratio defines a characteristic cooling time. Efficient cooling can facilitate gravitational contraction, whereas inefficient cooling can allow a pressure-supported atmosphere to persist.",
+      "equations": [
+        "u = 3*n*k_B*T/2",
+        "C = n_e*n_i*Lambda(T)",
+        "t_cool = u/C",
+        "t_ff = sqrt(3*pi/(32*G*rho))"
+      ],
+      "limitations": "The cooling function depends on composition, ionization and temperature. The free-fall expression assumes a uniform pressureless sphere initially at rest. Galaxy formation also involves feedback and cosmological accretion.",
+      "exercise": "At fixed composition and temperature, how does cooling time change when all particle densities double?",
+      "solution": "Thermal energy density doubles while radiative losses increase fourfold. The cooling time decreases by half.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Sections 1.2.3–1.3 and Chapters 8–9"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "galaxy_interactions",
+      "title": "Galaxy interactions and merger dynamics",
+      "keywords": [
+        "galaxy",
+        "merger",
+        "tidal",
+        "interaction",
+        "friction"
+      ],
+      "disciplines": [
+        "galactic_astrophysics",
+        "classical_mechanics"
+      ],
+      "beginner": "When galaxies pass near one another, their gravitational fields disturb their stars, gas and dark matter.",
+      "intermediate": "Gravity acts more strongly on the near side of an extended object than on its far side. This differential acceleration can distort galaxies and produce tidal streams. Gravitational interactions with surrounding matter can also transfer orbital energy and angular momentum.",
+      "advanced": "For a point mass M at distance R, the radial gravitational acceleration has magnitude GM/R squared. Differentiating with respect to R and multiplying by a small radial displacement r gives the leading-order tidal acceleration. This illustrates why close encounters are especially effective at producing gravitational disturbances.",
+      "equations": [
+        "g = G*M/R^2",
+        "abs(dg/dR) = 2*G*M/R^3",
+        "a_tidal approximately 2*G*M*r/R^3"
+      ],
+      "limitations": "The tidal approximation requires r much smaller than R. Real mergers involve extended mass distributions, gas dynamics, dynamical friction and complex orbital configurations.",
+      "exercise": "At fixed M and r, by what factor does tidal acceleration increase if R is halved?",
+      "solution": "It increases eightfold because the leading tidal term scales as R^(-3).",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Chapter 12, especially Sections 12.2–12.4"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "stellar_population_physics",
+      "title": "Stellar populations and initial mass functions",
+      "keywords": [
+        "stellar",
+        "population",
+        "imf",
+        "luminosity",
+        "age"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "galactic_astrophysics"
+      ],
+      "beginner": "A galaxy contains stars of different masses, ages and chemical compositions.",
+      "intermediate": "Massive stars generally consume their nuclear fuel much faster than low-mass stars. Consequently, the distribution of stellar masses and ages affects the spectrum and luminosity of a galaxy.",
+      "advanced": "An initial mass function describes the distribution of masses at stellar birth. For a power-law example, the number of stars within a mass interval is obtained by integrating the mass function. The total initial stellar mass requires weighting the same distribution by mass. Combining stellar evolution models with a star formation history permits estimates of integrated galactic spectra.",
+      "equations": [
+        "xi(m) = A*m^(-alpha)",
+        "N = integral[xi(m) dm]",
+        "M_total = integral[m*xi(m) dm]"
+      ],
+      "limitations": "A single power law is an illustrative model rather than a universal initial mass function. Stellar evolution, metallicity and dust affect observed spectra.",
+      "exercise": "For alpha=2.35, compare the number density per unit mass at m=2 and m=1 in the same mass units.",
+      "solution": "xi(2)/xi(1) = 2^(-2.35), approximately 0.196.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Section 1.2.10 and Chapters 9–10"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "galactic_chemical_evolution",
+      "title": "Chemical enrichment and galactic evolution",
+      "keywords": [
+        "chemical",
+        "enrichment",
+        "metallicity",
+        "elements",
+        "nucleosynthesis"
+      ],
+      "disciplines": [
+        "galactic_astrophysics",
+        "nuclear_physics",
+        "chemistry"
+      ],
+      "beginner": "Stars change the chemical composition of galaxies by producing and returning newly synthesized elements to their environment.",
+      "intermediate": "Successive generations of stars can form from chemically enriched gas. Stellar winds, supernovae and evolved stellar envelopes contribute different elements on different timescales.",
+      "advanced": "In an idealized closed-box chemical evolution model, gas is converted into long-lived stars while newly produced metals are returned to the remaining gas. With instantaneous recycling, homogeneous mixing and constant effective yield y, the metallicity increases logarithmically as the gas fraction decreases.",
+      "equations": [
+        "mu = M_gas/M_total",
+        "Z = Z_initial + y*ln(1/mu)"
+      ],
+      "limitations": "This simplified model assumes no inflow or outflow. It cannot describe delayed element production or detailed abundance patterns without extensions.",
+      "exercise": "For initially metal-free gas, y=0.01 and gas fraction mu=0.5, calculate Z.",
+      "solution": "Z = 0.01*ln(2), approximately 0.00693.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Sections 1.2.9 and 1.3; Chapter 10"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "gravitational_star_formation",
+      "title": "Gravitational collapse and star formation",
+      "keywords": [
+        "star",
+        "formation",
+        "molecular",
+        "cloud",
+        "collapse",
+        "gravity"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "interstellar_medium"
+      ],
+      "beginner": "Stars can form when dense regions of interstellar gas contract under their own gravity.",
+      "intermediate": "Gravitational attraction competes with thermal pressure, turbulence and magnetic support. Radiative cooling can help gas remain sufficiently cold to continue contracting.",
+      "advanced": "For a uniform pressureless sphere initially at rest, Newtonian gravitational collapse gives a free-fall time that depends on the inverse square root of the initial mass density. This timescale provides a reference for comparing gravitational contraction with cooling, feedback and other physical processes. It is not the exact formation time of an observed star.",
+      "equations": [
+        "rho = 3*M/(4*pi*R^3)",
+        "t_ff = sqrt(3*pi/(32*G*rho))"
+      ],
+      "limitations": "Real molecular clouds are neither uniform nor pressureless. Their evolution depends on turbulence, magnetic fields, fragmentation and feedback.",
+      "exercise": "How does the idealized free-fall time change when density increases by 100?",
+      "solution": "It decreases by a factor of ten.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Chapter 9: Star Formation in Galaxies"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "galaxy_structure",
+      "title": "Galaxy morphology and stellar structure",
+      "keywords": [
+        "galaxy",
+        "morphology",
+        "disc",
+        "disk",
+        "bulge",
+        "structure"
+      ],
+      "disciplines": [
+        "galactic_astrophysics",
+        "observational_astronomy"
+      ],
+      "beginner": "Galaxies exhibit different structures, including flattened discs, central bulges and extended stellar halos.",
+      "intermediate": "Astronomers quantify galaxy structure using surface brightness, stellar kinematics and other observations. A simple model for a galactic disc uses an exponentially decreasing surface mass density.",
+      "advanced": "For an axisymmetric exponential disc, integrate the surface density over concentric annuli of area 2*pi*R*dR. Substituting x=R/R_d reduces the total mass integral to the product of 2*pi*Sigma_0*R_d squared and the dimensionless integral of x*exp(-x). That integral equals one over the interval from zero to infinity.",
+      "equations": [
+        "Sigma(R) = Sigma_0*exp(-R/R_d)",
+        "M_disc = 2*pi*integral[R*Sigma(R) dR]",
+        "M_disc = 2*pi*Sigma_0*R_d^2"
+      ],
+      "limitations": "The result assumes an untruncated axisymmetric exponential surface mass-density profile. Observed light does not necessarily trace mass with a constant mass-to-light ratio.",
+      "exercise": "At fixed central surface mass density, how does disc mass change if scale length doubles?",
+      "solution": "The total disc mass increases fourfold.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Sections 2.3 and 11.4"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "stellar_hydrostatic_equilibrium",
+      "title": "Hydrostatic equilibrium and stellar structure",
+      "keywords": [
+        "stellar",
+        "pressure",
+        "hydrostatic",
+        "equilibrium",
+        "gravity"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "fluid_dynamics"
+      ],
+      "beginner": "A stable star maintains a balance between inward gravitational attraction and outward pressure-gradient forces.",
+      "intermediate": "Pressure generally increases toward the centre of a star. Each spherical layer must support the material above it while responding to the gravitational attraction of the enclosed mass.",
+      "advanced": "Stellar structure is governed by coupled differential equations describing mass conservation, momentum balance, energy generation and energy transport. Hydrostatic equilibrium alone is insufficient to determine the stellar structure; an equation of state and appropriate boundary conditions are also necessary.",
+      "equations": [
+        "dm/dr = 4*pi*r^2*rho",
+        "dP/dr = -G*m(r)*rho/r^2",
+        "P_gas = rho*k_B*T/(mu*m_u)",
+        "P_rad = a_rad*T^4/3"
+      ],
+      "derivations": [
+        "Consider a thin spherical shell of thickness dr and area 4*pi*r^2. Its mass is 4*pi*r^2*rho*dr. The inward gravitational force is G*m(r)*dm/r^2. The pressure force is -4*pi*r^2*dP. Equating the two gives dP/dr = -G*m(r)*rho/r^2."
+      ],
+      "worked_examples": [
+        "For a hypothetical uniform-density Newtonian star, integrating the pressure gradient with P(R)=0 gives P_c = 3*G*M^2/(8*pi*R^4). At fixed mass, halving the radius increases central pressure sixteenfold."
+      ],
+      "limitations": "The uniform-density model is illustrative. Real stars have nonuniform density, temperature and chemical composition. Rapid rotation and dynamical collapse can invalidate spherical hydrostatic equilibrium.",
+      "exercise": "At fixed radius, how does central pressure scale with mass in the uniform-density model?",
+      "solution": "It scales as M squared.",
+      "references": [
+        {
+          "source_id": "morison_astronomy",
+          "locator": "Chapters 2 and 7: stellar structure and evolution"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "stellar_energy_transport_physics",
+      "title": "Radiative diffusion and stellar energy transport",
+      "keywords": [
+        "radiative",
+        "convection",
+        "transport",
+        "opacity",
+        "stellar"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "radiation_physics",
+        "thermodynamics"
+      ],
+      "beginner": "Energy generated inside a star must travel outward before it can escape as radiation.",
+      "intermediate": "Photons undergo repeated interactions with matter. In some regions radiation dominates energy transport, while in others moving material transports energy through convection.",
+      "advanced": "In optically thick material near local thermodynamic equilibrium, radiation transport can be approximated as diffusion. The Rosseland mean opacity determines the effective resistance to radiative energy transfer. A sufficiently steep temperature gradient can favour convection.",
+      "equations": [
+        "u_rad = a_rad*T^4",
+        "F_rad = -c/(3*kappa_R*rho)*du_rad/dr",
+        "F_rad = -16*sigma*T^3/(3*kappa_R*rho)*dT/dr",
+        "L_rad = 4*pi*r^2*F_rad"
+      ],
+      "derivations": [
+        "Start from the diffusion approximation F = -D*du/dr, with D = c/(3*kappa_R*rho). Differentiate u=a_rad*T^4 to obtain du/dr=4*a_rad*T^3*dT/dr. Using a_rad=4*sigma/c gives F_rad=-16*sigma*T^3/(3*kappa_R*rho)*dT/dr."
+      ],
+      "worked_examples": [
+        "Holding density, temperature and temperature gradient fixed, doubling opacity decreases the predicted radiative flux by a factor of two."
+      ],
+      "limitations": "Diffusion requires sufficiently large optical depth. It is not appropriate for freely streaming radiation or all stellar atmospheric layers.",
+      "exercise": "Why is radiative flux positive outward when temperature decreases with radius?",
+      "solution": "Because dT/dr is negative and the diffusion equation contains a minus sign.",
+      "references": [
+        {
+          "source_id": "morison_astronomy",
+          "locator": "Chapter 2: solar energy production and transport"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "massive_stellar_evolution_physics",
+      "title": "Massive stars and advanced nuclear burning",
+      "keywords": [
+        "massive",
+        "star",
+        "evolution",
+        "burning",
+        "helium",
+        "collapse"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "nuclear_physics"
+      ],
+      "beginner": "Massive stars evolve through different nuclear burning stages as their interiors change in temperature and composition.",
+      "intermediate": "Hydrogen burning produces helium. Later stages can involve helium, carbon, neon, oxygen and silicon burning, depending on stellar mass and evolution. Advanced stages can occur over much shorter timescales than hydrogen burning.",
+      "advanced": "Nuclear energy release competes with radiation and neutrino losses. Core contraction raises temperature and may enable further nuclear reactions. Formation of an iron-group core removes the possibility of sustained energy generation through ordinary exothermic fusion toward heavier nuclei.",
+      "equations": [
+        "Q = Delta_m*c^2",
+        "t_fuel approximately E_available/L_loss",
+        "L_loss = L_photon + L_neutrino"
+      ],
+      "derivations": [
+        "For approximately constant energy-loss rate, conservation of energy gives dE_available/dt=-L_loss. Integration over the burning interval gives t_fuel approximately E_available/L_loss."
+      ],
+      "worked_examples": [
+        "A hypothetical energy reservoir of 1e44 J depleted at 1e31 W lasts 1e13 seconds, approximately 317000 years. This is not a prediction for HD 226868."
+      ],
+      "limitations": "The final stellar fate depends on mass, metallicity, rotation, mass loss, binary interaction and uncertain explosion physics. Not every massive star produces a visible supernova or follows the same burning sequence.",
+      "exercise": "Why can increased neutrino energy losses shorten an advanced burning stage?",
+      "solution": "They increase the rate at which the available energy reservoir is depleted.",
+      "references": [
+        {
+          "source_id": "morison_astronomy",
+          "locator": "Chapter 7: Stellar Evolution"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "stellar_wind_physics",
+      "title": "Stellar winds and mass-loss dynamics",
+      "keywords": [
+        "stellar",
+        "wind",
+        "mass",
+        "loss",
+        "outflow",
+        "radiation"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "fluid_dynamics"
+      ],
+      "beginner": "Stars can continuously release material into their surroundings through stellar winds.",
+      "intermediate": "In hot luminous stars, radiation can transfer momentum to atmospheric gas. Interaction with spectral lines can help accelerate the material outward.",
+      "advanced": "Mass conservation in a steady spherical outflow relates density to radial velocity and distance. When velocity approaches a constant terminal value, density decreases approximately as the inverse square of radius.",
+      "equations": [
+        "M_dot = 4*pi*r^2*rho*v",
+        "rho = M_dot/(4*pi*r^2*v)",
+        "L_kinetic = M_dot*v_inf^2/2"
+      ],
+      "derivations": [
+        "The mass crossing a spherical surface during time dt is rho*v*dt multiplied by the surface area 4*pi*r^2. Dividing by dt gives the mass-loss rate."
+      ],
+      "worked_examples": [
+        "For hypothetical mass loss of 1e-6 solar masses per year and terminal velocity 1000 km/s, M_dot is approximately 6.30e16 kg/s. The wind kinetic luminosity is approximately 3.15e28 W."
+      ],
+      "limitations": "The steady spherical approximation neglects clumping, rotation, magnetic fields, time variability and interaction with a binary companion.",
+      "exercise": "At constant wind speed and mass-loss rate, what happens to density when radius doubles?",
+      "solution": "Density decreases to one quarter.",
+      "references": [
+        {
+          "source_id": "agb_stars",
+          "locator": "Mass loss and circumstellar-envelope physics; supplementary hot-star wind theory requires a dedicated reference"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "nebular_photoionization",
+      "title": "Photoionization and nebular recombination",
+      "keywords": [
+        "nebula",
+        "photoionization",
+        "recombination",
+        "ionized",
+        "hydrogen"
+      ],
+      "disciplines": [
+        "atomic_physics",
+        "interstellar_medium",
+        "radiation_physics"
+      ],
+      "beginner": "Ultraviolet radiation from hot stars can remove electrons from hydrogen atoms and produce regions of ionized gas.",
+      "intermediate": "Free electrons may subsequently recombine with ions. Radiative transitions following recombination produce characteristic emission lines, including hydrogen Balmer lines.",
+      "advanced": "For an idealized homogeneous hydrogen nebula in steady ionization equilibrium, the ionizing photon supply balances recombinations described by an appropriate effective recombination coefficient. Under case-B assumptions this gives the Stromgren radius.",
+      "equations": [
+        "h*nu_threshold = 13.6 eV",
+        "Q_H = 4*pi*R_S^3*alpha_B*n_e*n_p/3",
+        "R_S = (3*Q_H/(4*pi*alpha_B*n_e*n_p))^(1/3)"
+      ],
+      "derivations": [
+        "The recombination rate per volume is alpha_B*n_e*n_p. Multiplying by the sphere volume 4*pi*R_S^3/3 gives the total effective recombination rate. Equating this rate to Q_H and solving for radius gives the equilibrium result."
+      ],
+      "worked_examples": [
+        "For hypothetical Q_H=1e49 photons/s, n_e=n_p=100 cm^-3 and alpha_B=2.6e-13 cm^3/s, the idealized radius is approximately 3.15 parsecs. These are illustrative parameters, not measurements of M42."
+      ],
+      "limitations": "Assumes uniform density, steady state, pure hydrogen, case-B recombination and an ionization-bounded nebula without significant dust absorption. Real nebulae are geometrically complex.",
+      "exercise": "How does the equilibrium radius change if hydrogen density increases eightfold?",
+      "solution": "With n_e=n_p, radius scales as n^(-2/3), so it becomes one quarter.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Appendix B1: ionization and recombination"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "thermal_bremsstrahlung",
+      "title": "Thermal bremsstrahlung and plasma emission",
+      "keywords": [
+        "bremsstrahlung",
+        "free",
+        "plasma",
+        "electron",
+        "ion",
+        "continuum"
+      ],
+      "disciplines": [
+        "plasma_physics",
+        "radiation_physics"
+      ],
+      "beginner": "An electron accelerated by the electric field of an ion can emit electromagnetic radiation without becoming bound to the ion.",
+      "intermediate": "This process produces a continuous spectrum rather than a single atomic spectral line. It is called free-free radiation or bremsstrahlung.",
+      "advanced": "In a nonrelativistic thermal plasma, the spectral emissivity contains a Boltzmann suppression factor at photon energies substantially exceeding the thermal energy k_B*T. The Gaunt factor accounts for quantum corrections to the simplified emission expression.",
+      "equations": [
+        "epsilon_nu proportional to Z^2*n_e*n_i*T^(-1/2)*exp(-h*nu/(k_B*T))*g_ff",
+        "epsilon_bolometric proportional to Z^2*n_e*n_i*T^(1/2)"
+      ],
+      "derivations": [
+        "Approximating the Gaunt factor as constant, integrate exp(-h*nu/(k_B*T)) over positive frequency. The integral contributes k_B*T/h, transforming the temperature dependence from T^(-1/2) to T^(1/2)."
+      ],
+      "worked_examples": [
+        "For T=1e6 K, k_B*T is approximately 86.2 eV. A 1 keV photon therefore has an exponential suppression factor of approximately exp(-11.6), or 9.1e-6."
+      ],
+      "limitations": "The simplified expression assumes a thermal nonrelativistic electron population. Optically thick emission, relativistic temperatures and varying Gaunt factors require extensions.",
+      "exercise": "At fixed ion charge, temperature and composition, what happens to emissivity when electron and ion densities double?",
+      "solution": "It increases fourfold.",
+      "references": [
+        {
+          "source_id": "galaxy_formation",
+          "locator": "Appendix B1: free-free emission and gas cooling"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "photodissociation_physics",
+      "title": "Photodissociation and molecular cloud interfaces",
+      "keywords": [
+        "photodissociation",
+        "molecular",
+        "ultraviolet",
+        "dust",
+        "cloud"
+      ],
+      "disciplines": [
+        "astrochemistry",
+        "interstellar_medium",
+        "radiation_physics"
+      ],
+      "beginner": "Ultraviolet radiation can change the chemical composition of gas near hot stars.",
+      "intermediate": "Molecules may absorb photons and break apart. Dust shielding and absorption by the molecules themselves can reduce the radiation reaching deeper regions.",
+      "advanced": "A simplified chemical model balances molecular formation with destruction by photodissociation. Radiation attenuation causes chemical abundances to vary throughout an illuminated cloud.",
+      "equations": [
+        "dI/ds = -alpha*I",
+        "I(s) = I_0*exp(-tau)",
+        "tau = integral[alpha ds]",
+        "dN/dt = R_form - k_diss*N"
+      ],
+      "derivations": [
+        "For constant absorption coefficient alpha, separate variables in the attenuation equation. Integrating dI/I=-alpha*ds gives ln(I/I_0)=-alpha*s. Exponentiation yields the attenuation law."
+      ],
+      "worked_examples": [
+        "At optical depth tau=3, transmitted intensity is exp(-3), approximately 4.98 percent of incident intensity."
+      ],
+      "limitations": "Real photodissociation regions require wavelength-dependent transfer, molecular self-shielding, chemical networks and thermal balance. This is introductory theory.",
+      "exercise": "What optical depth reduces intensity to one tenth in the pure-absorption model?",
+      "solution": "tau = ln(10), approximately 2.303.",
+      "references": [
+        {
+          "source_id": "astrobiology",
+          "locator": "Chapter 4.1: interstellar molecules; dedicated PDR reference required"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    },
+    {
+      "lesson_id": "stellar_neutrino_energy_losses",
+      "title": "Neutrino cooling in stellar interiors",
+      "keywords": [
+        "neutrino",
+        "cooling",
+        "stellar",
+        "energy",
+        "losses"
+      ],
+      "disciplines": [
+        "stellar_astrophysics",
+        "astroparticle_physics"
+      ],
+      "beginner": "Neutrinos can remove energy from stellar interiors because they interact only weakly with ordinary matter.",
+      "intermediate": "Besides nuclear reactions that produce neutrinos, sufficiently hot dense matter can generate neutrino pairs through various weak-interaction processes.",
+      "advanced": "Thermal neutrino production mechanisms include electron-positron annihilation, plasmon decay and neutrino bremsstrahlung. The importance of each channel depends on temperature, density and composition. Their energy losses enter the stellar energy conservation equation.",
+      "equations": [
+        "epsilon_net = epsilon_nuclear - epsilon_neutrino",
+        "L_neutrino = integral[epsilon_neutrino dm]"
+      ],
+      "derivations": [
+        "If epsilon_neutrino represents energy lost per unit mass per unit time, a mass element dm contributes epsilon_neutrino*dm to luminosity. Integrating over stellar mass gives the total production luminosity, which equals escaping luminosity when neutrinos escape freely."
+      ],
+      "worked_examples": [
+        "A hypothetical mass of 1e29 kg with uniform neutrino loss of 100 W/kg produces a neutrino luminosity of 1e31 W."
+      ],
+      "limitations": "Free escape may fail in extremely dense environments such as collapsing stellar cores. Detailed cooling rates require specialized microphysical models.",
+      "exercise": "If nuclear heating remains fixed while neutrino losses increase, what happens to net local energy production?",
+      "solution": "Net energy production decreases.",
+      "references": [
+        {
+          "source_id": "neutrino_astrophysics",
+          "locator": "Astrophysical neutrino sources; detailed stellar cooling rates require supplementary specialized references"
+        }
+      ],
+      "scientific_scope": "general_theory",
+      "editorial_status": "draft",
+      "scientifically_verified": false,
+      "reference_status": "candidate_textbook_locators",
+      "content_origin": "original_scientific_explanation",
+      "full_source_passages_reviewed": false
+    }
+  ]
+}

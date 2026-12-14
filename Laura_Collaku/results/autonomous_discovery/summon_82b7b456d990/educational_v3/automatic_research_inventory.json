@@ -1,0 +1,77 @@
+[
+  {
+    "source_id": "P1",
+    "title": "Detection of Gravitational Redshift in Open Cluster Nondegenerate Stars.",
+    "doi": "10.3847/1538-4357/ac5a59",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ac5a59/pdf",
+    "pdf_pages": 7,
+    "sha256": "7dc72af324b4f3a6b5d73c27ddef5bf44cb373d6a38dc80831db8cf4d57d43d1"
+  },
+  {
+    "source_id": "P2",
+    "title": "3D kinematics and age distribution of the Open Cluster population",
+    "doi": "10.1051/0004-6361/202039388",
+    "status": "matched_pdf_text",
+    "url": "https://arxiv.org/pdf/2012.04017v1",
+    "pdf_pages": 16,
+    "sha256": "20ce3c7d14f67e9601f0b146df3e667c9572748efb049c4f0f200b6b750d1830"
+  },
+  {
+    "source_id": "P3",
+    "title": "The GALAH survey: tracing the Galactic disc with open clusters.",
+    "doi": "10.1093/mnras/stab471",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P4",
+    "title": "An extension of the MILES library with derived T_eff_, log g, [Fe/H], and [{alpha}/Fe].",
+    "doi": "10.1093/mnras/stab076",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P5",
+    "title": "Clusters and mirages: cataloguing stellar aggregates in the Milky Way.",
+    "doi": "10.1051/0004-6361/201936691",
+    "status": "matched_pdf_text",
+    "url": "https://arxiv.org/pdf/1911.07075",
+    "pdf_pages": 24,
+    "sha256": "dfea2d20ff12352cea1a8d3179ce16932624b26c2922d4fb46718871df3a46e7"
+  },
+  {
+    "source_id": "P6",
+    "title": "To use or not to use synthetic stellar spectra in population synthesis models?",
+    "doi": "10.1093/mnras/stz3023",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P7",
+    "title": "Painting a portrait of the Galactic disc with its stellar clusters.",
+    "doi": "10.1051/0004-6361/202038192",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P8",
+    "title": "WIYN Open Cluster study. LXXXII. Radial-velocity measurements and spectroscopic binary orbits in the open cluster NGC 7789.",
+    "doi": "10.3847/1538-3881/abad3b",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-3881/abad3b/pdf",
+    "pdf_pages": 25,
+    "sha256": "246fb109028a5d95d66c93e342f0f8e708bd169e9aaf8040a55bc3756c4cd736"
+  },
+  {
+    "source_id": "P9",
+    "title": "A Gaia DR2 view of the open cluster population in the Milky Way.",
+    "doi": "10.1051/0004-6361/201833476",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P10",
+    "title": "Memberships, distances, and proper motions of the open clusters NGC 2112, NGC 2477, NGC 7789, and Collinder 261 from Gaia-DR2.",
+    "doi": "10.1088/1538-3873/aae0d2",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.1088/1538-3873/aae0d2/pdf",
+    "pdf_pages": 15,
+    "sha256": "01bbd6621c2ae96b140c287600c6a20e16aaa6bcd6cd516725d71b610170313e"
+  }
+]

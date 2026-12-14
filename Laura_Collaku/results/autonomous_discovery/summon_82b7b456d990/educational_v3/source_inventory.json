@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P1",
+    "title": "Detection of Gravitational Redshift in Open Cluster Nondegenerate Stars.",
+    "doi": "10.3847/1538-4357/ac5a59",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P2",
+    "title": "3D kinematics and age distribution of the Open Cluster population",
+    "doi": "10.1051/0004-6361/202039388",
+    "has_abstract": true,
+    "has_excerpts": true
+  },
+  {
+    "id": "P3",
+    "title": "The GALAH survey: tracing the Galactic disc with open clusters.",
+    "doi": "10.1093/mnras/stab471",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P4",
+    "title": "An extension of the MILES library with derived T_eff_, log g, [Fe/H], and [{alpha}/Fe].",
+    "doi": "10.1093/mnras/stab076",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P5",
+    "title": "Clusters and mirages: cataloguing stellar aggregates in the Milky Way.",
+    "doi": "10.1051/0004-6361/201936691",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P6",
+    "title": "To use or not to use synthetic stellar spectra in population synthesis models?",
+    "doi": "10.1093/mnras/stz3023",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P7",
+    "title": "Painting a portrait of the Galactic disc with its stellar clusters.",
+    "doi": "10.1051/0004-6361/202038192",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P8",
+    "title": "WIYN Open Cluster study. LXXXII. Radial-velocity measurements and spectroscopic binary orbits in the open cluster NGC 7789.",
+    "doi": "10.3847/1538-3881/abad3b",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P9",
+    "title": "A Gaia DR2 view of the open cluster population in the Milky Way.",
+    "doi": "10.1051/0004-6361/201833476",
+    "has_abstract": true,
+    "has_excerpts": false
+  },
+  {
+    "id": "P10",
+    "title": "Memberships, distances, and proper motions of the open clusters NGC 2112, NGC 2477, NGC 7789, and Collinder 261 from Gaia-DR2.",
+    "doi": "10.1088/1538-3873/aae0d2",
+    "has_abstract": true,
+    "has_excerpts": false
+  }
+]

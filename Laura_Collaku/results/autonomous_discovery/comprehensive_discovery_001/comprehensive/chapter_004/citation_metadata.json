@@ -1,0 +1,306 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "A long-term photometric study of the near-contact binary RU Ursae  Minoris.",
+        "doi": "10.1086/589976",
+        "bibcode": "2008PASP..120..720L",
+        "year": "2008",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "The near-contact binary RU Ursae Minoris.",
+        "doi": "10.1093/pasj/58.2.361",
+        "bibcode": "2006PASJ...58..361Z",
+        "year": "2006",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "A Photometric study of the near-contact system RU Ursae Minoris.",
+        "doi": "10.1051/0004-6361:20010178",
+        "bibcode": "2001A&A...369..960M",
+        "year": "2001",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Detection of Semidetached Eclipsing Binaries from TESS.",
+        "doi": "10.3847/1538-3881/adb846",
+        "bibcode": "2025AJ....169..202D",
+        "year": "2025",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "Detection of Contact Binary Candidates Observed By TESS Using the Autoencoder Neural Network.",
+        "doi": "10.3847/1538-3881/ad3048",
+        "bibcode": "2024AJ....167..192D",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "TESS Eclipsing Binary stars. I. Short-cadence observations of 4584 eclipsing binaries in sectors 1-26.",
+        "doi": "10.3847/1538-4365/ac324a",
+        "bibcode": "2022ApJS..258...16P",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P8",
+      "publication": {
+        "title": "Evolutionary inference and statistical constraints on Algols including SD2-type near contact binaries.",
+        "doi": "10.1093/mnras/stac037",
+        "bibcode": "2022MNRAS.511..488W",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "HT Lyn and IR Lyn: Two Semi-detached-type Near-contact Binaries with Stable Orbital Period.",
+        "doi": "10.1088/1674-4527/ac93d4",
+        "bibcode": "2022RAA....22k5015M",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P10",
+      "publication": {
+        "title": "Semidetached double-lined eclipsing binaries: Stellar parameters and rare classes.",
+        "doi": "10.1093/mnras/stz3363",
+        "bibcode": "2020MNRAS.491.5489M",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T4001",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "7. Cosimo’s Stars",
+      "pdf_page": 120,
+      "search_topic": "RU UMi Roche geometry light curve solution"
+    },
+    {
+      "source_id": "T4002",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "2.9 Reconnection Layers in 3D",
+      "pdf_page": 98,
+      "search_topic": "RU UMi Roche geometry light curve solution"
+    },
+    {
+      "source_id": "T4003",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "Epilogue",
+      "pdf_page": 329,
+      "search_topic": "RU UMi Roche geometry light curve solution"
+    },
+    {
+      "source_id": "T4004",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "9. Chaos in the Cosmos",
+      "pdf_page": 142,
+      "search_topic": "RU UMi Roche geometry light curve solution"
+    },
+    {
+      "source_id": "T4005",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "13.1.2 Photometric Properties",
+      "pdf_page": 598,
+      "search_topic": "RU UMi photometric mass ratio inclination"
+    },
+    {
+      "source_id": "T4006",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "13.1.7 Shapes",
+      "pdf_page": 608,
+      "search_topic": "RU UMi photometric mass ratio inclination"
+    },
+    {
+      "source_id": "T4007",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "7. Extended Mass Distributions: Spiral Galaxies",
+      "pdf_page": 159,
+      "search_topic": "RU UMi photometric mass ratio inclination"
+    },
+    {
+      "source_id": "T4008",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "4. Gravitational Two-Body Problem",
+      "pdf_page": 107,
+      "search_topic": "RU UMi photometric mass ratio inclination"
+    },
+    {
+      "source_id": "T4009",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "10.3.9 Estimating Stellar Masses and Star-Formation Histories of Galaxies",
+      "pdf_page": 507,
+      "search_topic": "RU UMi photometric mass ratio inclination"
+    },
+    {
+      "source_id": "T4010",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "6. Gravitational Three-Body Problem",
+      "pdf_page": 145,
+      "search_topic": "RU UMi Roche lobe filling component"
+    },
+    {
+      "source_id": "T4011",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "14.2.7 The Idea of Unification",
+      "pdf_page": 660,
+      "search_topic": "RU UMi Roche lobe filling component"
+    },
+    {
+      "source_id": "T4012",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "19.5 Chandrasekhar Limit for White-Dwarf Mass: M < 1.4M[sub(odot)]",
+      "pdf_page": 150,
+      "search_topic": "RU UMi Roche lobe filling component"
+    },
+    {
+      "source_id": "T4013",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "5. Tidal Forces",
+      "pdf_page": 135,
+      "search_topic": "RU UMi Roche lobe filling component"
+    },
+    {
+      "source_id": "T4014",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "9.2.1 Simulated Transport at Earth",
+      "pdf_page": 360,
+      "search_topic": "RU UMi Roche lobe filling component"
+    },
+    {
+      "source_id": "T4015",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 11.4 Humanistic Implications of Discovering Life Beyond Earth\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 765,
+      "search_topic": "RU UMi near-contact reclassification"
+    },
+    {
+      "source_id": "T4016",
+      "book_id": "7d9c4d3bbcb3b1674f245fa915b7608b54c6325a1c67ef57a5736f78ed0fbde7",
+      "book_title": "Eruptions on the Sun",
+      "author": "Not recorded",
+      "section_title": "6.1 ``Reconnection´´ of Filaments",
+      "pdf_page": 184,
+      "search_topic": "RU UMi near-contact reclassification"
+    },
+    {
+      "source_id": "T4017",
+      "book_id": "7d9c4d3bbcb3b1674f245fa915b7608b54c6325a1c67ef57a5736f78ed0fbde7",
+      "book_title": "Eruptions on the Sun",
+      "author": "Not recorded",
+      "section_title": "6.2.1 Cruciform Structures",
+      "pdf_page": 187,
+      "search_topic": "RU UMi near-contact reclassification"
+    },
+    {
+      "source_id": "T4018",
+      "book_id": "77905d3f64fb9f74b4e024dfa1f522c6951dc9281739420d2100ea408da6c6a4",
+      "book_title": "Das Leben der Sterne. Teil I Von der Dunkelwolke zum Protostern (Matthias Heyssler)",
+      "author": "Not recorded",
+      "section_title": "2.3 Klassifikation der Sterne",
+      "pdf_page": 32,
+      "search_topic": "RU UMi near-contact reclassification"
+    },
+    {
+      "source_id": "T4019",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "5.9 Rayleigh-Taylor Instabilities",
+      "pdf_page": 134,
+      "search_topic": "RU UMi near-contact reclassification"
+    },
+    {
+      "source_id": "T4020",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.3 Eclipsing Binaries",
+      "pdf_page": 79,
+      "search_topic": "SD1 SD2 near-contact binary definitions"
+    },
+    {
+      "source_id": "T4026",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "4. Gravitational Two-Body Problem",
+      "pdf_page": 109,
+      "search_topic": "partial eclipse photometric mass ratio degeneracy"
+    }
+  ],
+  "textbook_passages": []
+}

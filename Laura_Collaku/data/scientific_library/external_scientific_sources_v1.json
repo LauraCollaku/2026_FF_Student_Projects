@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    {
+      "source_id": "tong_general_relativity",
+      "title": "General Relativity",
+      "authors": "David Tong",
+      "source_type": "university_lecture_notes",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html",
+      "redistribution_authorized": false,
+      "full_text_reviewed": false,
+      "license_status": "permission_not_established"
+    },
+    {
+      "source_id": "openstax_black_holes",
+      "title": "Astronomy 2e",
+      "authors": "OpenStax",
+      "source_type": "online_textbook",
+      "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+      "redistribution_authorized": false,
+      "full_text_reviewed": false,
+      "license_status": "permission_not_established"
+    },
+    {
+      "source_id": "openstax_black_hole_evidence",
+      "title": "Astronomy 2e: Evidence for Black Holes",
+      "authors": "OpenStax",
+      "source_type": "online_textbook_chapter",
+      "url": "https://openstax.org/books/astronomy-2e/pages/24-6-evidence-for-black-holes",
+      "redistribution_authorized": false,
+      "full_text_reviewed": false,
+      "license_status": "permission_not_established"
+    },
+    {
+      "source_id": "ligo_gravitational_waves",
+      "title": "Gravitational-Wave Science",
+      "authors": "LIGO Scientific Collaboration",
+      "source_type": "scientific_educational_resource",
+      "url": "https://ligo.org/gravitational-wave-science/",
+      "redistribution_authorized": false,
+      "full_text_reviewed": false,
+      "license_status": "permission_not_established"
+    }
+  ]
+}

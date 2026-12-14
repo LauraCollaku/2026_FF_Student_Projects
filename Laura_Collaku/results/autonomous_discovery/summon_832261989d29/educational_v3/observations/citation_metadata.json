@@ -1,0 +1,220 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+        "doi": "10.1093/mnras/stad872",
+        "bibcode": "2023MNRAS.521.5232W",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+        "doi": "10.1093/mnras/stab3119",
+        "bibcode": "2022MNRAS.509.1912O",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Spectroscopic study of five SB1 stars with CP components.",
+        "doi": "10.1093/mnras/stac1723",
+        "bibcode": "2022MNRAS.515.4350C",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T9001",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "12.3.2 Hadronic Versus Leptonic Emission",
+      "pdf_page": 373,
+      "search_topic": "instrumentation and detection methods"
+    },
+    {
+      "source_id": "T9002",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 12.1 Exoplanets: Methods for Their Detection and Their Habitability Potential\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 783,
+      "search_topic": "instrumentation and detection methods"
+    },
+    {
+      "source_id": "T9003",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "4.1.3 Coronal Bright Points",
+      "pdf_page": 69,
+      "search_topic": "instrumentation and detection methods"
+    },
+    {
+      "source_id": "T9004",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 11.3 SETI: Its Goals and Accomplishments\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 755,
+      "search_topic": "instrumentation and detection methods"
+    },
+    {
+      "source_id": "T9005",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "4.3 The Doppler Method",
+      "pdf_page": 77,
+      "search_topic": "instrumentation and detection methods"
+    },
+    {
+      "source_id": "T9006",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "2.3.2 Elliptical Galaxies",
+      "pdf_page": 66,
+      "search_topic": "actual available observations and data products"
+    },
+    {
+      "source_id": "T9007",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 401,
+      "search_topic": "actual available observations and data products"
+    },
+    {
+      "source_id": "T9008",
+      "book_id": "be761773a802ffe5a0c56c4cf51ee9805d7f32f352842311e12807e253092688",
+      "book_title": "Dark Energy: Observational and Theoretical Approaches",
+      "author": "Pilar Ruiz-Lapuente",
+      "section_title": "4.4 Cosmological constant as dark energy",
+      "pdf_page": 146,
+      "search_topic": "actual available observations and data products"
+    },
+    {
+      "source_id": "T9009",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "2.1 Astronomical Observations",
+      "pdf_page": 47,
+      "search_topic": "actual available observations and data products"
+    },
+    {
+      "source_id": "T9010",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 7,
+      "search_topic": "actual available observations and data products"
+    },
+    {
+      "source_id": "T9011",
+      "book_id": "4c54468c1a18f9f9e6dd22a0bd86917a1d2fb420f5fb34853a436f66852d711d",
+      "book_title": "Fundamentals of Neutrino Physics and Astrophysi",
+      "author": "Not recorded",
+      "section_title": "8.2 Wave-packet treatment",
+      "pdf_page": 321,
+      "search_topic": "uncertainty propagation and selection effects"
+    },
+    {
+      "source_id": "T9012",
+      "book_id": "4c54468c1a18f9f9e6dd22a0bd86917a1d2fb420f5fb34853a436f66852d711d",
+      "book_title": "Fundamentals of Neutrino Physics and Astrophysi",
+      "author": "Not recorded",
+      "section_title": "8.1 Plane-wave approximation",
+      "pdf_page": 309,
+      "search_topic": "uncertainty propagation and selection effects"
+    },
+    {
+      "source_id": "T9013",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "8.4.2 Low Density Separatrices: Drift Instabilities and Separatrix Rippling",
+      "pdf_page": 340,
+      "search_topic": "uncertainty propagation and selection effects"
+    },
+    {
+      "source_id": "T9015",
+      "book_id": "7397c733c44846ddc2b63f1df057ca4e2f0aff15e98577bfaf120b0ceaa73544",
+      "book_title": "Dark Energy: Theory and Observations",
+      "author": "Luca Amendola, Shinji Tsujikawa",
+      "section_title": "4.11 Perturbed photon propagation",
+      "pdf_page": 92,
+      "search_topic": "uncertainty propagation and selection effects"
+    }
+  ],
+  "textbook_passages": []
+}

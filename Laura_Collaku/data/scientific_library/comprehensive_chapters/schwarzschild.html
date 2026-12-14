@@ -1,0 +1,1311 @@
+
+<article class="deep-chapter">
+
+<h2>Schwarzschild Spacetime and Event Horizons</h2>
+
+<p>
+From Newtonian gravitation to the causal geometry of black holes.
+This chapter develops the physics of an idealized nonrotating,
+uncharged black hole, beginning with classical mechanics and
+progressing to relativistic spacetime.
+</p>
+
+<p class="notice">
+Educational draft. All numerical examples are hypothetical
+unless explicitly identified as observational measurements.
+</p>
+
+<h3>1. Newtonian gravity: the classical foundation</h3>
+
+<p>
+Before introducing curved spacetime, we must understand what
+gravity means in classical physics. Newtonian mechanics describes
+gravitation as an attractive interaction between objects possessing
+mass. For two point masses, the strength of the gravitational
+interaction depends on their masses and their separation.
+</p>
+
+\[
+F=\frac{GMm}{r^2}
+\]
+
+<p>
+Here G is the gravitational constant, M is the central mass,
+m is the mass of the second object, and r is their separation.
+The equation gives the magnitude of the force. Its direction is
+toward the attracting mass.
+</p>
+
+<p>
+Because the acceleration of the smaller object is obtained by
+dividing the force by its own mass, the resulting gravitational
+acceleration is independent of its mass when the central mass
+is treated as fixed.
+</p>
+
+\[
+g(r)=\frac{GM}{r^2}
+\]
+
+<p>
+This cancellation is physically important. It means that two
+test particles released under identical conditions follow the
+same gravitational trajectory, regardless of their individual
+masses, provided that other forces can be neglected.
+</p>
+
+<p>
+Newtonian gravity is extraordinarily successful for describing
+planetary motion, satellites and many stellar systems. However,
+it assumes a universal time and does not provide a complete
+description of gravitation when velocities approach the speed
+of light or gravitational fields become sufficiently strong.
+</p>
+
+<h4>Derivation: classical escape velocity</h4>
+
+<p>
+Consider a particle launched radially away from an isolated,
+spherical mass. Taking gravitational potential energy to vanish
+at infinity, its mechanical energy is
+</p>
+
+\[
+E=\frac{1}{2}mv^2-\frac{GMm}{r}.
+\]
+
+<p>
+The minimum escape condition corresponds to arriving infinitely
+far away with vanishing speed. Its total mechanical energy is
+therefore zero. Rearranging the energy equation gives
+</p>
+
+\[
+\begin{aligned}
+\frac{1}{2}mv_{\mathrm{esc}}^2&=\frac{GMm}{r},\\
+v_{\mathrm{esc}}^2&=\frac{2GM}{r},\\
+v_{\mathrm{esc}}&=\sqrt{\frac{2GM}{r}}.
+\end{aligned}
+\]
+
+<p>
+The escape speed increases when the central mass increases or
+the starting radius decreases. Formally substituting the speed
+of light into this Newtonian expression produces the length
+scale 2GM/c².
+</p>
+
+<p>
+Although this coincides with the Schwarzschild radius, the
+Newtonian argument is not a derivation of an event horizon.
+An event horizon is a relativistic causal boundary, not simply
+a location at which a classical object has insufficient kinetic
+energy to escape.
+</p>
+
+
+<h3>2. Special relativity and the spacetime interval</h3>
+
+<p>
+Special relativity replaces the independent classical concepts
+of space and time with a unified four-dimensional description.
+Different inertial observers can disagree about spatial distances
+and elapsed coordinate times between events, while agreeing
+on the spacetime interval.
+</p>
+
+<p>
+Using the metric-signature convention (-,+,+,+), the interval
+in Cartesian inertial coordinates is
+</p>
+
+\[
+ds^2=-c^2dt^2+dx^2+dy^2+dz^2.
+\]
+
+<p>
+An event is represented by four coordinates. The interval
+describes the geometrical relationship between neighbouring
+events. Its sign determines which types of trajectories are
+physically possible.
+</p>
+
+<ul>
+<li>Timelike intervals have negative squared interval.</li>
+<li>Null intervals have zero squared interval.</li>
+<li>Spacelike intervals have positive squared interval.</li>
+</ul>
+
+<p>
+Massive particles follow timelike trajectories. Light follows
+null trajectories in the geometrical-optics approximation.
+Spacelike separated events cannot be connected by a causal
+signal travelling at or below the speed of light.
+</p>
+
+<h4>Proper time</h4>
+
+<p>
+Proper time is the time measured by a clock travelling along
+a timelike trajectory. In flat spacetime it satisfies
+</p>
+
+\[
+ds^2=-c^2d\tau^2.
+\]
+
+<p>
+For motion with speed v, the spatial displacement obeys
+dx²+dy²+dz²=v²dt². Substitution gives
+</p>
+
+\[
+-c^2d\tau^2=-c^2dt^2+v^2dt^2.
+\]
+
+\[
+\frac{d\tau}{dt}=\sqrt{1-\frac{v^2}{c^2}}.
+\]
+
+<p>
+This is the special-relativistic time-dilation relation.
+It demonstrates that elapsed proper time depends on the
+trajectory through spacetime rather than on a universal
+external clock.
+</p>
+
+<p>
+General relativity preserves this geometrical interpretation
+but permits the spacetime metric to vary from one location
+to another.
+</p>
+
+
+<h3>3. The equivalence principle</h3>
+
+<p>
+Imagine an enclosed laboratory falling freely toward Earth.
+Objects released inside it appear weightless relative to the
+laboratory. They are still moving under Earth's gravitational
+influence, but they share approximately the same acceleration.
+</p>
+
+<p>
+A second laboratory accelerating through otherwise empty
+space can produce effects that resemble the local influence
+of gravity. An unsupported object appears to accelerate toward
+the floor of the accelerating laboratory.
+</p>
+
+<p>
+These thought experiments motivate the equivalence principle.
+Within a sufficiently small freely falling laboratory,
+nongravitational experiments reproduce the local laws of
+special relativity.
+</p>
+
+<p>
+The qualification about laboratory size matters. Gravity can
+vary across an extended region. Two separated freely falling
+particles may accelerate relative to one another because
+they experience different gravitational environments.
+</p>
+
+<p>
+Such tidal effects cannot generally be removed by choosing
+a freely falling reference frame. They provide a physical
+way of understanding spacetime curvature.
+</p>
+
+
+<h3>4. Einstein's field equations</h3>
+
+<p>
+General relativity describes gravitation through spacetime
+geometry. Matter and energy influence that geometry, and
+the geometry determines the possible trajectories of freely
+moving particles and light.
+</p>
+
+\[
+G_{\mu\nu}+\Lambda g_{\mu\nu}
+=\frac{8\pi G}{c^4}T_{\mu\nu}.
+\]
+
+<p>
+The metric tensor g specifies how spacetime intervals are
+calculated. The Einstein tensor contains information about
+curvature, while the stress-energy tensor describes energy
+density, momentum density, pressure and stresses.
+</p>
+
+\[
+G_{\mu\nu}
+=R_{\mu\nu}-\frac{1}{2}Rg_{\mu\nu}.
+\]
+
+<p>
+The Ricci tensor is constructed from spacetime curvature,
+and R is its scalar contraction. The field equations are
+a coupled system of nonlinear differential equations for
+the metric.
+</p>
+
+<p>
+For the vacuum Schwarzschild problem, we neglect the
+cosmological constant and set the stress-energy tensor
+to zero in the exterior region.
+</p>
+
+\[
+T_{\mu\nu}=0,\qquad \Lambda=0.
+\]
+
+\[
+R_{\mu\nu}=0.
+\]
+
+<p>
+A particularly important distinction is that vanishing
+Ricci curvature does not imply that every component of
+the Riemann curvature tensor vanishes. The exterior of
+a gravitating body may be a vacuum while still exhibiting
+tidal gravitational effects.
+</p>
+
+
+<h3>5. Constructing the Schwarzschild geometry</h3>
+
+<p>
+We seek a vacuum solution that is static, spherically
+symmetric and asymptotically flat. Spherical symmetry means
+that no angular direction is physically preferred.
+The radial coordinate is chosen so that a sphere at
+coordinate r has surface area 4πr².
+</p>
+
+<p>
+A suitable exterior metric ansatz is
+</p>
+
+\[
+ds^2=-A(r)c^2dt^2+B(r)dr^2+r^2d\Omega^2,
+\]
+
+\[
+d\Omega^2=d\theta^2+\sin^2\theta\,d\phi^2.
+\]
+
+<p>
+The unknown functions A and B determine temporal and
+radial geometry. Introduce a function f(r) through
+B(r)=1/f(r).
+</p>
+
+<p>
+Substitution into the vacuum Einstein equations yields
+the radial equation
+</p>
+
+\[
+rf'(r)+f(r)-1=0.
+\]
+
+<p>
+Recognize the first two terms as the derivative of rf.
+The equation therefore becomes
+</p>
+
+\[
+\frac{d}{dr}[rf(r)]=1.
+\]
+
+<p>
+Integrating with respect to r gives
+</p>
+
+\[
+rf(r)=r+C,
+\]
+
+\[
+f(r)=1+\frac{C}{r}.
+\]
+
+<p>
+The remaining vacuum equations imply that A is proportional
+to f. Normalization of the time coordinate at infinity
+sets the proportionality constant to one.
+</p>
+
+<p>
+To determine C, compare the weak-field metric with the
+Newtonian gravitational potential. In the weak-field limit,
+the temporal metric factor satisfies approximately
+</p>
+
+\[
+A(r)\approx1+\frac{2\Phi(r)}{c^2},
+\]
+
+\[
+\Phi(r)=-\frac{GM}{r}.
+\]
+
+<p>
+Matching these expressions identifies the integration constant
+as -2GM/c². The resulting line element is
+</p>
+
+\[
+\boxed{
+ds^2=-f(r)c^2dt^2+
+\frac{dr^2}{f(r)}
++r^2d\Omega^2
+}
+\]
+
+\[
+f(r)=1-\frac{2GM}{rc^2}.
+\]
+
+<p>
+This is the Schwarzschild metric. The calculation above is
+a reduced derivation: the detailed tensor calculation leading
+to the radial Einstein equation is not reproduced here.
+That calculation belongs in the later tensor-calculus chapter.
+</p>
+
+
+<h3>6. Characteristic gravitational scales</h3>
+
+<p>
+The mass of a black hole defines a natural length scale,
+called the gravitational radius.
+</p>
+
+\[
+r_g=\frac{GM}{c^2}.
+\]
+
+<p>
+For a Schwarzschild black hole, the horizon radius is
+twice this length.
+</p>
+
+\[
+r_s=2r_g=\frac{2GM}{c^2}.
+\]
+
+<p>
+The distinction between r_g and r_s is important because
+astronomical publications often express distances in units
+of gravitational radii. Confusing the two conventions can
+produce a factor-of-two error in physical calculations.
+</p>
+
+<p>
+The Schwarzschild radial coordinate is an areal radius.
+It defines the area of spherical surfaces. A radial coordinate
+difference is not generally equal to the proper distance
+measured along a spatial slice.
+</p>
+
+\[
+d\ell=\frac{dr}{\sqrt{1-r_s/r}}
+\]
+
+<p>
+This expression describes radial proper length on a
+constant-Schwarzschild-time exterior slice.
+</p>
+
+
+<h3>7. Gravitational time dilation</h3>
+
+<p>
+Consider a clock maintained at a fixed radius outside a
+Schwarzschild black hole. Its spatial coordinates do not change,
+so dr, dθ and dφ vanish along its trajectory.
+</p>
+
+<p>
+The metric becomes
+</p>
+
+\[
+-c^2d\tau^2=-f(r)c^2dt^2.
+\]
+
+<p>
+Dividing by -c²dt² and taking the future-directed root gives
+</p>
+
+\[
+\boxed{
+\frac{d\tau}{dt}=\sqrt{1-\frac{r_s}{r}}
+}
+\]
+
+<p>
+Here t is the Schwarzschild coordinate time, normalized
+to agree with proper time for a stationary observer at
+infinity. The proper time τ is measured by the local
+stationary clock.
+</p>
+
+<p>
+Far from the central mass, the ratio approaches one.
+Closer to the horizon, the ratio decreases. At a fixed
+radius of twice the Schwarzschild radius, the clock
+accumulates approximately 0.707 seconds of proper time
+per second of asymptotically normalized coordinate time.
+</p>
+
+<p>
+This does not mean that a person near the black hole
+experiences their own biological processes slowing down.
+Local physical processes continue according to local
+proper time. The effect appears when comparing clocks
+associated with different trajectories or gravitational
+locations.
+</p>
+
+<p>
+The formula must not be extended to a stationary observer
+on or inside the horizon. Such an observer cannot maintain
+a timelike worldline there.
+</p>
+
+<img src="assets/schwarzschild_clock.png"
+alt="Static clock rate as a function of radius">
+
+<p class="muted">
+Figure 1. Static-clock rate outside the Schwarzschild horizon.
+The horizontal coordinate is normalized by the horizon radius.
+The graph does not describe freely falling clocks.
+</p>
+
+
+<h3>8. Gravitational redshift</h3>
+
+<p>
+A useful consequence of gravitational time dilation is
+the change in frequency measured by stationary observers
+at different gravitational locations.
+</p>
+
+<p>
+Because the exterior Schwarzschild geometry is stationary,
+successive wave crests propagate between stationary
+emission and reception points with the same coordinate-time
+separation. Their proper-time separations, however, depend
+on the temporal metric factor at each location.
+</p>
+
+\[
+\nu_{\mathrm{em}}
+=\frac{1}{\sqrt{f(r_{\mathrm{em}})}\,\Delta t},
+\]
+
+\[
+\nu_{\mathrm{obs}}
+=\frac{1}{\sqrt{f(r_{\mathrm{obs}})}\,\Delta t}.
+\]
+
+<p>
+Dividing the measured frequencies produces
+</p>
+
+\[
+\frac{\nu_{\mathrm{obs}}}{\nu_{\mathrm{em}}}
+=
+\sqrt{\frac{f(r_{\mathrm{em}})}
+{f(r_{\mathrm{obs}})}}.
+\]
+
+<p>
+When the receiving observer is very far away,
+the denominator approaches one.
+</p>
+
+\[
+\nu_\infty=\nu_{\mathrm{em}}
+\sqrt{1-\frac{r_s}{r_{\mathrm{em}}}}.
+\]
+
+<p>
+Define the redshift parameter through the ratio of
+emitted to received frequency.
+</p>
+
+\[
+1+z=
+\frac{\nu_{\mathrm{em}}}{\nu_\infty}
+=
+\frac{1}{\sqrt{1-r_s/r_{\mathrm{em}}}}.
+\]
+
+<p>
+Radiation emitted by a stationary source deeper within
+the gravitational potential is measured at lower frequency
+by an observer far away. The wavelength increases
+correspondingly.
+</p>
+
+<p>
+Real accretion flows also exhibit orbital motion,
+Doppler shifts, relativistic beaming and gravitational
+lensing. Therefore, a measured spectral shift cannot
+generally be interpreted using this stationary-emitter
+formula alone.
+</p>
+
+<img src="assets/schwarzschild_redshift.png"
+alt="Gravitational redshift outside a Schwarzschild horizon">
+
+<p class="muted">
+Figure 2. Redshift between a stationary emitter and infinity.
+The idealized stationary-source redshift grows without bound
+as the emission radius approaches the horizon.
+</p>
+
+
+<h3>9. What is an event horizon?</h3>
+
+<p>
+An event horizon is a boundary defined by the causal
+relationships between events. In an asymptotically flat
+black hole spacetime, events in the black hole region cannot
+send future-directed causal signals to future null infinity.
+</p>
+
+<p>
+This definition is more fundamental than the familiar
+description of a surface from which light cannot escape.
+It concerns the complete future evolution of spacetime,
+not the mechanical energy of a projectile.
+</p>
+
+<p>
+The horizon is not a solid shell, and classical general
+relativity does not require an observer crossing a regular
+horizon to encounter a material barrier.
+</p>
+
+<p>
+The inability to escape does not arise because light
+locally travels slower than c. Instead, the possible
+future-directed trajectories are restricted by spacetime's
+causal geometry.
+</p>
+
+<p>
+Understanding the horizon therefore requires analysing
+light propagation in coordinates that remain valid during
+horizon crossing.
+</p>
+
+
+<h3>10. Radial propagation of light</h3>
+
+<p>
+For a radial light ray, angular displacements vanish and
+the spacetime interval is null.
+</p>
+
+\[
+0=-f(r)c^2dt^2+\frac{dr^2}{f(r)}.
+\]
+
+<p>
+Multiplying by f and rearranging gives
+</p>
+
+\[
+\left(\frac{dr}{dt}\right)^2=c^2f(r)^2,
+\]
+
+\[
+\frac{dr}{dt}=\pm c\left(1-\frac{r_s}{r}\right).
+\]
+
+<p>
+Outside the horizon, the positive sign corresponds to
+outgoing light and the negative sign to incoming light.
+Both coordinate speeds approach zero as the horizon is
+approached in Schwarzschild coordinates.
+</p>
+
+<p>
+However, dr/dt is a coordinate velocity. A stationary
+local observer outside the horizon measures radial
+proper distance dℓ=dr/√f and proper time dτ=√f dt.
+The corresponding locally measured light speed is
+</p>
+
+\[
+\left|\frac{d\ell}{d\tau}\right|
+=
+\frac{1}{f}
+\left|\frac{dr}{dt}\right|=c.
+\]
+
+<p>
+The apparent reduction of coordinate speed therefore
+does not represent a failure of special relativity.
+It arises from the choice of coordinates and their
+relationship to local measurements.
+</p>
+
+
+<h3>11. Coordinate singularities and physical curvature</h3>
+
+<p>
+The Schwarzschild metric appears problematic at two
+radial locations: the horizon and the origin. At the
+horizon, the radial metric component diverges while
+the temporal metric component vanishes.
+</p>
+
+<p>
+A divergence in a metric component is not sufficient
+to establish a physical singularity. Coordinates are
+mathematical labels, and some coordinate systems fail
+even when the underlying geometry remains regular.
+</p>
+
+<p>
+A useful coordinate-independent diagnostic is the
+Kretschmann scalar, formed by contracting the Riemann
+curvature tensor with itself.
+</p>
+
+\[
+K=R_{\alpha\beta\gamma\delta}
+R^{\alpha\beta\gamma\delta}.
+\]
+
+<p>
+For Schwarzschild spacetime,
+</p>
+
+\[
+K=\frac{48G^2M^2}{c^4r^6}.
+\]
+
+<p>
+At the horizon, substitution of r=2GM/c² gives
+</p>
+
+\[
+K(r_s)=\frac{3c^8}{4G^4M^4}.
+\]
+
+<p>
+For nonzero black hole mass, this quantity remains finite.
+It instead diverges as r approaches zero.
+</p>
+
+<p>
+The finite curvature invariant at the horizon is evidence
+that the apparent singularity there is associated with
+Schwarzschild coordinates. To establish regularity more
+directly, we introduce a coordinate system in which the
+metric remains nonsingular across the future horizon.
+</p>
+
+<p>
+Notice also the inverse fourth-power mass dependence at
+the horizon. A larger Schwarzschild black hole has smaller
+curvature at its horizon than a smaller one, despite
+possessing greater total mass.
+</p>
+
+
+<h3>12. Eddington-Finkelstein coordinates</h3>
+
+<p>
+Introduce the tortoise radial coordinate r*, defined
+through a radial transformation that incorporates the
+factor f(r).
+</p>
+
+\[
+\frac{dr_*}{dr}=\frac{1}{f(r)}.
+\]
+
+<p>
+Integrating outside the horizon gives
+</p>
+
+\[
+r_*=r+r_s\ln\left|\frac{r}{r_s}-1\right|.
+\]
+
+<p>
+Define the advanced time coordinate v by
+</p>
+
+\[
+v=t+\frac{r_*}{c}.
+\]
+
+<p>
+The coordinate differential is
+</p>
+
+\[
+dt=dv-\frac{dr}{cf(r)}.
+\]
+
+<p>
+Insert this expression into the radial part of the
+Schwarzschild metric.
+</p>
+
+\[
+-fc^2dt^2+\frac{dr^2}{f}
+=
+-fc^2\left(dv-\frac{dr}{cf}\right)^2
++\frac{dr^2}{f}.
+\]
+
+<p>
+Expanding the square shows that the two terms containing
+dr²/f cancel exactly.
+</p>
+
+\[
+\boxed{
+ds^2=-fc^2dv^2+2c\,dv\,dr+r^2d\Omega^2
+}
+\]
+
+<p>
+The new metric coefficients remain finite at the
+Schwarzschild horizon. These coordinates permit a
+regular extension through the future horizon.
+</p>
+
+<h4>Light propagation across the horizon</h4>
+
+<p>
+For radial null trajectories the transformed metric gives
+</p>
+
+\[
+0=-fc^2dv^2+2c\,dv\,dr.
+\]
+
+<p>
+One family of solutions satisfies dv=0 and describes
+incoming radial light. The other family satisfies
+</p>
+
+\[
+\frac{dr}{dv}
+=
+\frac{c}{2}\left(1-\frac{r_s}{r}\right).
+\]
+
+<p>
+Outside the horizon, this second family's radial coordinate
+increases toward the future. At the horizon the radial
+coordinate remains constant. Inside the future horizon,
+the same expression becomes negative.
+</p>
+
+<p>
+Thus, even the outward-directed radial light family moves
+toward decreasing areal radius inside the black hole.
+This conclusion is a consequence of the metric's causal
+structure, not a Newtonian force preventing a photon from
+reaching an escape velocity.
+</p>
+
+<img src="assets/schwarzschild_light.png"
+alt="Outgoing radial null trajectories in advanced coordinates">
+
+<p class="muted">
+Figure 3. Coordinate slope of the outgoing radial null family
+in ingoing Eddington-Finkelstein coordinates. Negative slope
+inside the horizon means decreasing areal radius toward
+increasing advanced time.
+</p>
+
+
+<h3>13. Tidal forces and local gravitational physics</h3>
+
+<p>
+An extended object falling toward a black hole does not
+occupy a single spatial point. Different parts of it
+experience different gravitational environments.
+The resulting relative acceleration can stretch the object
+radially and compress it in transverse directions.
+</p>
+
+<p>
+In the Newtonian approximation, gravitational acceleration
+has magnitude GM/r². Its radial derivative has magnitude
+</p>
+
+\[
+\left|\frac{dg}{dr}\right|=\frac{2GM}{r^3}.
+\]
+
+<p>
+For a small radial separation L, the leading differential
+acceleration is approximately
+</p>
+
+\[
+\Delta a\simeq\frac{2GML}{r^3}.
+\]
+
+<p>
+The scaling also agrees with the radial tidal coefficient
+in a radially freely falling orthonormal frame in
+Schwarzschild spacetime. The Newtonian calculation provides
+intuition, while the relativistic interpretation is governed
+by geodesic deviation and spacetime curvature.
+</p>
+
+<p>
+Evaluating the expression at the Schwarzschild horizon gives
+</p>
+
+\[
+\Delta a(r_s)\simeq
+\frac{c^6L}{4G^2M^2}.
+\]
+
+<p>
+For fixed separation L, horizon tidal acceleration scales
+inversely with the square of black hole mass.
+Consequently, horizon crossing need not involve the same
+tidal conditions for stellar-mass and supermassive
+black holes.
+</p>
+
+
+<h3>14. Photon spheres and stable circular orbits</h3>
+
+<p>
+The event horizon is not the only physically significant
+radius in Schwarzschild spacetime. The geometry also permits
+a circular null orbit at the photon sphere and defines a
+minimum radius for stable circular timelike geodesics.
+</p>
+
+<p>
+For an equatorial massive test particle, introduce the
+specific angular momentum l and conserved specific energy E.
+The normalization of its four-velocity gives the radial
+effective-potential equation
+</p>
+
+\[
+\frac{1}{2}\left(\frac{dr}{d\tau}\right)^2
++V_{\mathrm{eff}}(r)=\frac{E^2}{2c^2},
+\]
+
+\[
+V_{\mathrm{eff}}(r)=
+\frac{1}{2}
+\left(1-\frac{2r_g}{r}\right)
+\left(c^2+\frac{l^2}{r^2}\right).
+\]
+
+<p>
+Expanding this expression reveals its relationship to
+classical orbital mechanics.
+</p>
+
+\[
+V_{\mathrm{eff}}
+=\frac{c^2}{2}-\frac{GM}{r}
++\frac{l^2}{2r^2}
+-\frac{GMl^2}{c^2r^3}.
+\]
+
+<p>
+The inverse-radius term represents Newtonian gravitational
+potential energy per unit mass. The inverse-square term
+is associated with angular momentum. The additional
+inverse-cube term is a relativistic contribution that
+changes the stability of circular orbits.
+</p>
+
+<p>
+Circular orbits require the first radial derivative of
+the effective potential to vanish. Stable circular orbits
+additionally require a positive second derivative.
+</p>
+
+\[
+\frac{dV_{\mathrm{eff}}}{dr}=0
+\quad\Rightarrow\quad
+l^2=\frac{GMr^2}{r-3r_g}.
+\]
+
+<p>
+Substituting this circular-orbit condition into the
+second derivative shows that stability changes at r=6r_g.
+This limiting orbit is called the innermost stable
+circular orbit, or ISCO.
+</p>
+
+\[
+r_{\mathrm{ISCO}}=6r_g=3r_s.
+\]
+
+<p>
+For light, the relevant radial effective potential is
+proportional to f(r)/r². Setting its derivative to zero
+identifies the circular null orbit at
+</p>
+
+\[
+r_{\mathrm{ph}}=3r_g=\frac{3}{2}r_s.
+\]
+
+<p>
+This photon orbit is unstable. A small radial perturbation
+can cause a photon to depart from the circular trajectory.
+The photon sphere should not be confused with the event
+horizon or the apparent size of a black hole shadow.
+</p>
+
+<table>
+<tr><th>Characteristic surface or orbit</th>
+<th>Radius in gravitational units</th></tr>
+<tr><td>Event horizon</td><td>2 r_g</td></tr>
+<tr><td>Photon sphere</td><td>3 r_g</td></tr>
+<tr><td>Innermost stable circular orbit</td><td>6 r_g</td></tr>
+</table>
+
+<p>
+These values apply to Schwarzschild geometry. Black hole
+rotation changes the orbital structure and requires a
+Kerr spacetime description.
+</p>
+
+
+<h3>15. Application to Cygnus X-1</h3>
+
+<p>
+Cygnus X-1 provides a natural context for learning why
+relativistic orbital dynamics and radiation propagation
+matter in compact-object astrophysics.
+</p>
+
+<p>
+The black hole and its stellar companion must be treated
+as distinct astronomical entities. Radiation from surrounding
+matter can carry information about the gravitational field,
+orbital dynamics and accretion environment.
+</p>
+
+<p>
+The Schwarzschild solution is a valuable starting model,
+but it is not sufficient for detailed interpretation of
+a rotating accreting black hole. Spin affects the position
+of stable orbits, energy conversion and the propagation
+of radiation through the surrounding spacetime.
+</p>
+
+<p>
+A later research chapter will connect these foundational
+equations to relativistic continuum fitting, spectral
+hardening, observational uncertainties and spin inference.
+No hypothetical mass used in this chapter is being presented
+as a measured Cygnus X-1 parameter.
+</p>
+
+
+<h3>16. Worked numerical examples</h3>
+
+<h4>Example 1 — Characteristic black hole radius</h4>
+
+<p>
+Consider an idealized Schwarzschild black hole with a mass
+of ten solar masses. Using SI units,
+</p>
+
+\[
+M=10(1.98847\times10^{30})\ \mathrm{kg}.
+\]
+
+\[
+r_s=\frac{
+2(6.67430\times10^{-11})
+(1.98847\times10^{31})
+}{(299792458)^2}.
+\]
+
+\[
+r_s\approx29.53\ \mathrm{km}.
+\]
+
+<p>
+Its gravitational radius is approximately 14.77 km.
+The horizon area is approximately 1.096×10¹⁰ square metres.
+</p>
+
+
+<h4>Example 2 — Comparing stationary clocks</h4>
+
+<p>
+A clock is maintained at r=4r_s. Suppose that a distant
+stationary clock records an elapsed time of 60 seconds.
+Find the elapsed proper time of the local clock.
+</p>
+
+\[
+\Delta\tau=60\sqrt{1-\frac14}.
+\]
+
+\[
+\Delta\tau\approx51.96\ \mathrm{s}.
+\]
+
+<p>
+The local clock accumulates approximately 8.04 fewer
+seconds than the distant clock during the specified
+coordinate-time interval.
+</p>
+
+
+<h4>Example 3 — Spectral redshift</h4>
+
+<p>
+A stationary hypothetical source emits light at a
+wavelength of 500 nm from radius 2r_s.
+Determine the wavelength measured at infinity.
+</p>
+
+\[
+\lambda_\infty
+=\frac{\lambda_{\mathrm{em}}}
+{\sqrt{1-r_s/r}}.
+\]
+
+\[
+\lambda_\infty=\frac{500}{\sqrt{1/2}}
+\approx707.1\ \mathrm{nm}.
+\]
+
+<p>
+The calculation isolates gravitational redshift.
+It excludes Doppler motion and interactions with
+surrounding matter.
+</p>
+
+
+<h4>Example 4 — Tidal effects</h4>
+
+<p>
+Compare the horizon tidal acceleration across the same
+small radial separation for hypothetical black holes
+of ten and one million solar masses.
+</p>
+
+\[
+\frac{\Delta a_{10}}{\Delta a_{10^6}}
+=\left(\frac{10^6}{10}\right)^2
+=10^{10}.
+\]
+
+<p>
+The smaller black hole produces a horizon tidal
+acceleration ten billion times greater in this
+idealized comparison.
+</p>
+
+
+<h4>Example 5 — Relativistic orbital scales</h4>
+
+<p>
+For the hypothetical ten-solar-mass black hole,
+the gravitational radius is approximately 14.77 km.
+The three characteristic radii are therefore
+</p>
+
+\[
+r_s\approx29.53\ \mathrm{km},
+\]
+
+\[
+r_{\mathrm{ph}}\approx44.30\ \mathrm{km},
+\]
+
+\[
+r_{\mathrm{ISCO}}\approx88.60\ \mathrm{km}.
+\]
+
+<p>
+The existence of a horizon at 29.53 km does not imply
+that stable circular massive-particle orbits can extend
+down to this radius.
+</p>
+
+
+<h3>17. Scientific exercises</h3>
+
+<details>
+<summary>Exercise 1 — Dimensional analysis</summary>
+<p>Show that GM/c² has dimensions of length.</p>
+<details>
+<summary>Solution</summary>
+<p>G has units m³ kg⁻¹ s⁻².
+Multiplication by mass and division by c² leaves metres.</p>
+</details>
+</details>
+
+<details>
+<summary>Exercise 2 — Mass scaling</summary>
+<p>Calculate the Schwarzschild radius of a hypothetical
+three-solar-mass black hole.</p>
+<details>
+<summary>Solution</summary>
+<p>The radius is approximately 8.86 km.</p>
+</details>
+</details>
+
+<details>
+<summary>Exercise 3 — Horizon area</summary>
+<p>How does horizon area change if mass triples?</p>
+<details>
+<summary>Solution</summary>
+<p>Area is proportional to mass squared.
+The area increases by a factor of nine.</p>
+</details>
+</details>
+
+<details>
+<summary>Exercise 4 — Proper time</summary>
+<p>Find the static-clock rate at r=10r_s.</p>
+<details>
+<summary>Solution</summary>
+\[
+d\tau/dt=\sqrt{0.9}\approx0.94868.
+\]
+</details>
+</details>
+
+<details>
+<summary>Exercise 5 — Inverse time dilation</summary>
+<p>At which radius does a stationary clock accumulate
+half the proper time of a clock at infinity?</p>
+<details>
+<summary>Solution</summary>
+\[
+1-r_s/r=0.25
+\]
+\[
+r=\frac43r_s.
+\]
+</details>
+</details>
+
+<details>
+<summary>Exercise 6 — Redshift</summary>
+<p>Find the gravitational redshift of a stationary
+emitter at 2r_s observed at infinity.</p>
+<details>
+<summary>Solution</summary>
+\[
+z=\sqrt{2}-1\approx0.4142.
+\]
+</details>
+</details>
+
+<details>
+<summary>Exercise 7 — Coordinate velocity</summary>
+<p>Does a vanishing Schwarzschild coordinate speed
+mean that a local measurement finds light at rest?</p>
+<details>
+<summary>Solution</summary>
+<p>No. Coordinate velocity depends on the coordinate
+system. A local inertial observer measures light speed c.</p>
+</details>
+</details>
+
+<details>
+<summary>Exercise 8 — Curvature scaling</summary>
+<p>By what factor does the horizon Kretschmann scalar
+change when black hole mass doubles?</p>
+<details>
+<summary>Solution</summary>
+<p>It decreases to one sixteenth of its initial value.</p>
+</details>
+</details>
+
+<details>
+<summary>Exercise 9 — Causal propagation</summary>
+<p>Find dr/dv for outgoing radial light at r=r_s/2
+in ingoing Eddington-Finkelstein coordinates.</p>
+<details>
+<summary>Solution</summary>
+\[
+dr/dv=-c/2.
+\]
+<p>The areal radius decreases. This is a coordinate
+slope, not a local measurement of light speed.</p>
+</details>
+</details>
+
+<details>
+<summary>Exercise 10 — Orbital stability</summary>
+<p>Can a massive test particle follow a stable circular
+Schwarzschild geodesic at 4r_g?</p>
+<details>
+<summary>Solution</summary>
+<p>No. Stable circular timelike geodesics require
+r greater than 6r_g. The ISCO at 6r_g is marginally stable.</p>
+</details>
+</details>
+
+
+<h3>18. Scientific references and limitations</h3>
+
+<ol>
+<li>
+David Tong, General Relativity, Section 1:
+Geodesics in Spacetime.
+<a href="https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html">
+University lecture notes</a>.
+</li>
+
+<li>
+David Tong, General Relativity, Section 4:
+The Einstein Equations.
+<a href="https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html">
+University lecture notes</a>.
+</li>
+
+<li>
+David Tong, General Relativity, Section 6:
+Black Holes.
+<a href="https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html">
+University lecture notes</a>.
+</li>
+
+<li>
+OpenStax, Astronomy 2e, Section 24.5:
+Black Holes.
+<a href="https://openstax.org/books/astronomy-2e/pages/24-5-black-holes">
+Online textbook</a>.
+</li>
+</ol>
+
+<p>
+These are original educational explanations supported by
+the listed references and standard theoretical calculations.
+A complete tensor-level derivation, detailed historical
+research and independent scientific editorial review remain
+pending.
+</p>
+
+</article>

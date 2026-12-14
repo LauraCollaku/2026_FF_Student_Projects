@@ -1,0 +1,229 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+        "doi": "10.1093/mnras/stad872",
+        "bibcode": "2023MNRAS.521.5232W",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+        "doi": "10.1093/mnras/stab3119",
+        "bibcode": "2022MNRAS.509.1912O",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Spectroscopic study of five SB1 stars with CP components.",
+        "doi": "10.1093/mnras/stac1723",
+        "bibcode": "2022MNRAS.515.4350C",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T10001",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "5.1.4 Method IV: According to Skokić et al. (ch52014SoPh..289.1471S); A Comparison of Various Methods",
+      "pdf_page": 102,
+      "search_topic": "comparison of published results"
+    },
+    {
+      "source_id": "T10002",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 3: Hubble ’s Pioneering Study",
+      "pdf_page": 27,
+      "search_topic": "comparison of published results"
+    },
+    {
+      "source_id": "T10003",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 10: Variable Stars",
+      "pdf_page": 125,
+      "search_topic": "comparison of published results"
+    },
+    {
+      "source_id": "T10004",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "7.2.3 Reynolds Stresses: Results of Measurements",
+      "pdf_page": 164,
+      "search_topic": "comparison of published results"
+    },
+    {
+      "source_id": "T10005",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "11 Theory and Applications of Non-relativistic and Relativistic Turbulent Reconnection",
+      "pdf_page": 418,
+      "search_topic": "comparison of published results"
+    },
+    {
+      "source_id": "T10006",
+      "book_id": "2cde7c9c86f56b5e6cfa075b6bab1dc6c2d1ec3f551ebabc9cf9392806e35d3e",
+      "book_title": "The Magnetic Solar System",
+      "author": "Not recorded",
+      "section_title": "9.5.2 Raising Awareness of the State of Our Space Environment",
+      "pdf_page": 296,
+      "search_topic": "object specific worked problems"
+    },
+    {
+      "source_id": "T10007",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 11.1 Mind in Universe: On the Origin, Evolution, and Distribution of Intelligent Life in Space\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 732,
+      "search_topic": "object specific worked problems"
+    },
+    {
+      "source_id": "T10008",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "19. Outside the Universe",
+      "pdf_page": 326,
+      "search_topic": "object specific worked problems"
+    },
+    {
+      "source_id": "T10009",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "Chapter",
+      "pdf_page": 62,
+      "search_topic": "object specific worked problems"
+    },
+    {
+      "source_id": "T10010",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "5. Tidal Forces",
+      "pdf_page": 127,
+      "search_topic": "object specific worked problems"
+    },
+    {
+      "source_id": "T10011",
+      "book_id": "be761773a802ffe5a0c56c4cf51ee9805d7f32f352842311e12807e253092688",
+      "book_title": "Dark Energy: Observational and Theoretical Approaches",
+      "author": "Pilar Ruiz-Lapuente",
+      "section_title": "10.7 The future",
+      "pdf_page": 333,
+      "search_topic": "open questions and future observations"
+    },
+    {
+      "source_id": "T10012",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "8.6 Conclusions and Future Directions",
+      "pdf_page": 348,
+      "search_topic": "open questions and future observations"
+    },
+    {
+      "source_id": "T10013",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "6.4.1 Local vs. Global Control of Dayside Reconnection",
+      "pdf_page": 278,
+      "search_topic": "open questions and future observations"
+    },
+    {
+      "source_id": "T10014",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "6.1 Introduction",
+      "pdf_page": 224,
+      "search_topic": "open questions and future observations"
+    },
+    {
+      "source_id": "T10015",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 1.3 Online, Classroom and Wilderness Teaching Environments: Reaching Astrobiology Learners of All Ages Around the World\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 48,
+      "search_topic": "open questions and future observations"
+    }
+  ],
+  "textbook_passages": []
+}

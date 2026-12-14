@@ -1,0 +1,62 @@
+{
+  "version": "2.0.0",
+  "mapping": {
+    "atomic_transitions": [
+      "atomic_spectroscopy"
+    ],
+    "hydrogen_spectrum": [
+      "atomic_spectroscopy"
+    ],
+    "blackbody_radiation": [
+      "thermal_radiation"
+    ],
+    "thermal_radiation_laws": [
+      "thermal_radiation"
+    ],
+    "nuclear_fusion": [
+      "stellar_fusion"
+    ],
+    "orbital_dynamics": [
+      "orbital_mechanics"
+    ],
+    "stellar_rotation": [
+      "solar_rotation"
+    ],
+    "magnetic_reconnection": [
+      "magnetic_reconnection"
+    ],
+    "dark_matter_halos": [
+      "galactic_dynamics"
+    ],
+    "galactic_rotation_curves": [
+      "galactic_dynamics"
+    ],
+    "galaxy_formation": [
+      "galaxy_formation_physics"
+    ],
+    "galaxy_evolution": [
+      "galaxy_formation_physics",
+      "galactic_chemical_evolution"
+    ],
+    "galaxy_mergers": [
+      "galaxy_interactions"
+    ],
+    "galactic_stellar_populations": [
+      "stellar_population_physics"
+    ],
+    "galactic_star_formation": [
+      "gravitational_star_formation",
+      "stellar_population_physics"
+    ],
+    "star_formation": [
+      "gravitational_star_formation"
+    ],
+    "chemical_enrichment": [
+      "galactic_chemical_evolution"
+    ],
+    "galaxy_morphology": [
+      "galaxy_structure"
+    ]
+  },
+  "association_status": "editorially_selected_candidate"
+}

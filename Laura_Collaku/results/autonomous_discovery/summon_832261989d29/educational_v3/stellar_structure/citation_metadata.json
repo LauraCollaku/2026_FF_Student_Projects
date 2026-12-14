@@ -1,0 +1,214 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+        "doi": "10.1093/mnras/stad872",
+        "bibcode": "2023MNRAS.521.5232W",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T5001",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "17. Stellar Remnants",
+      "pdf_page": 460,
+      "search_topic": "stellar plasma and equation of state"
+    },
+    {
+      "source_id": "T5002",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "10.1.2 Stellar Evolution",
+      "pdf_page": 475,
+      "search_topic": "stellar plasma and equation of state"
+    },
+    {
+      "source_id": "T5003",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "13.5 Line Emission, Ionisation and Recombination Processes",
+      "pdf_page": 425,
+      "search_topic": "stellar plasma and equation of state"
+    },
+    {
+      "source_id": "T5004",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "6.3.2 Stellar Activity Versus Stellar Age",
+      "pdf_page": 151,
+      "search_topic": "stellar plasma and equation of state"
+    },
+    {
+      "source_id": "T5005",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "10.2 Fundamental Problems with Magnetic Reconnection in Solar Atmosphere",
+      "pdf_page": 384,
+      "search_topic": "stellar plasma and equation of state"
+    },
+    {
+      "source_id": "T5006",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "15.1 Hydrostatic Equilibrium",
+      "pdf_page": 117,
+      "search_topic": "hydrostatic equilibrium"
+    },
+    {
+      "source_id": "T5007",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "17.1 L ∼ M[sup(3)] Relation for Hydrostatic, Radiative Stellar Envelopes",
+      "pdf_page": 128,
+      "search_topic": "hydrostatic equilibrium"
+    },
+    {
+      "source_id": "T5008",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "8.2.1 Gas Density Profile",
+      "pdf_page": 393,
+      "search_topic": "hydrostatic equilibrium"
+    },
+    {
+      "source_id": "T5009",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "15.3 Hydrostatic Balance in the Stellar Interior and the Virial Temperature",
+      "pdf_page": 120,
+      "search_topic": "hydrostatic equilibrium"
+    },
+    {
+      "source_id": "T5010",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "2.1.2 Solar System Formation",
+      "pdf_page": 54,
+      "search_topic": "hydrostatic equilibrium"
+    },
+    {
+      "source_id": "T5011",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "16. Stellar Structure and Evolution",
+      "pdf_page": 432,
+      "search_topic": "stellar structure equations"
+    },
+    {
+      "source_id": "T5012",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "10.1.1 Basic Equations of Stellar Structure",
+      "pdf_page": 474,
+      "search_topic": "stellar structure equations"
+    },
+    {
+      "source_id": "T5013",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "10.1 The Basic Concepts of Stellar Evolution",
+      "pdf_page": 471,
+      "search_topic": "stellar structure equations"
+    },
+    {
+      "source_id": "T5014",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "17.2 Horizontal-Track Kelvin–Helmholtz Contraction to the Main Sequence",
+      "pdf_page": 130,
+      "search_topic": "radiative and convective energy transport"
+    },
+    {
+      "source_id": "T5015",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "17.4 Hayashi Track Contraction of Fully Convective Proto-Stars",
+      "pdf_page": 132,
+      "search_topic": "radiative and convective energy transport"
+    },
+    {
+      "source_id": "T5016",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "8.1.2 The Tachocline",
+      "pdf_page": 166,
+      "search_topic": "radiative and convective energy transport"
+    },
+    {
+      "source_id": "T5017",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "3.1.2 The Solar Atmosphere",
+      "pdf_page": 68,
+      "search_topic": "radiative and convective energy transport"
+    }
+  ],
+  "textbook_passages": []
+}

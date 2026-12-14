@@ -1,0 +1,79 @@
+[
+  {
+    "source_id": "P1",
+    "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+    "doi": "10.3847/2515-5172/ad25eb",
+    "status": "matched_html_text",
+    "url": "https://iopscience.iop.org/article/10.3847/2515-5172/ad25eb",
+    "sha256": "47ceaf724920778f943233639ccbaf9cecb6da4e35bc14c781cbdf0c0d9dc1f1"
+  },
+  {
+    "source_id": "P2",
+    "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+    "doi": "10.1093/mnras/stt416",
+    "status": "matched_pdf_text",
+    "url": "https://arxiv.org/pdf/1303.1017v1",
+    "pdf_pages": 12,
+    "sha256": "9cc42bfb5c8a2c5d0448dc97e389f7802afa850104fdadb869e2f74d3c11c7f2"
+  },
+  {
+    "source_id": "P3",
+    "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+    "doi": "10.3847/1538-3881/ad4d56",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-3881/ad4d56/pdf",
+    "pdf_pages": 13,
+    "sha256": "9781269d18d339aaa870e345822e08a1a5e09446759d141bd2b8f9cc92e16259"
+  },
+  {
+    "source_id": "P4",
+    "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+    "doi": "10.1093/mnras/stad872",
+    "status": "matched_pdf_text",
+    "url": "https://arxiv.org/pdf/2206.05251",
+    "pdf_pages": 23,
+    "sha256": "63e3b74a7ecaae26d9167e361814500796af20b37f7dcc085f6a294f2df61c45"
+  },
+  {
+    "source_id": "P5",
+    "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+    "doi": "10.1051/0004-6361/202245330",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P6",
+    "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+    "doi": "10.1093/mnras/stab3119",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P7",
+    "title": "Spectroscopic study of five SB1 stars with CP components.",
+    "doi": "10.1093/mnras/stac1723",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P8",
+    "title": "Revisiting bright δ Scuti stars and their period-luminosity relation with TESS and Gaia DR3.",
+    "doi": "10.1093/mnras/stac2132",
+    "status": "matched_pdf_text",
+    "url": "https://arxiv.org/pdf/2207.00343",
+    "pdf_pages": 15,
+    "sha256": "87b0036befdc0b952e2794e8a7186b6bee35d1fa76194bfd4ddfb38154d6e870"
+  },
+  {
+    "source_id": "P9",
+    "title": "Gaia Early Data Release 3. The Gaia Catalogue of Nearby Stars.",
+    "doi": "10.1051/0004-6361/202039498",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P10",
+    "title": "The Hipparcos-Gaia Catalog of Accelerations: Gaia EDR3 edition.",
+    "doi": "10.3847/1538-4365/abf93c",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4365/abf93c/pdf",
+    "pdf_pages": 14,
+    "sha256": "77ded8bf115678f734e158e920080793a1bb96f3630d8f19313089ce9c94a9d6"
+  }
+]

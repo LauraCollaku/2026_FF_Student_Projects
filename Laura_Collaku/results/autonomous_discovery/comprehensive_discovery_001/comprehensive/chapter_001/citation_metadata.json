@@ -1,0 +1,270 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "A long-term photometric study of the near-contact binary RU Ursae  Minoris.",
+        "doi": "10.1086/589976",
+        "bibcode": "2008PASP..120..720L",
+        "year": "2008",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "The near-contact binary RU Ursae Minoris.",
+        "doi": "10.1093/pasj/58.2.361",
+        "bibcode": "2006PASJ...58..361Z",
+        "year": "2006",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "A Photometric study of the near-contact system RU Ursae Minoris.",
+        "doi": "10.1051/0004-6361:20010178",
+        "bibcode": "2001A&A...369..960M",
+        "year": "2001",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Detection of Semidetached Eclipsing Binaries from TESS.",
+        "doi": "10.3847/1538-3881/adb846",
+        "bibcode": "2025AJ....169..202D",
+        "year": "2025",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "Detection of Contact Binary Candidates Observed By TESS Using the Autoencoder Neural Network.",
+        "doi": "10.3847/1538-3881/ad3048",
+        "bibcode": "2024AJ....167..192D",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "TESS Eclipsing Binary stars. I. Short-cadence observations of 4584 eclipsing binaries in sectors 1-26.",
+        "doi": "10.3847/1538-4365/ac324a",
+        "bibcode": "2022ApJS..258...16P",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P8",
+      "publication": {
+        "title": "Evolutionary inference and statistical constraints on Algols including SD2-type near contact binaries.",
+        "doi": "10.1093/mnras/stac037",
+        "bibcode": "2022MNRAS.511..488W",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "HT Lyn and IR Lyn: Two Semi-detached-type Near-contact Binaries with Stable Orbital Period.",
+        "doi": "10.1088/1674-4527/ac93d4",
+        "bibcode": "2022RAA....22k5015M",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P10",
+      "publication": {
+        "title": "Semidetached double-lined eclipsing binaries: Stellar parameters and rare classes.",
+        "doi": "10.1093/mnras/stz3363",
+        "bibcode": "2020MNRAS.491.5489M",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T1001",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "9. Chaos in the Cosmos",
+      "pdf_page": 147,
+      "search_topic": "RU Ursae Minoris discovery variable star designation"
+    },
+    {
+      "source_id": "T1002",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 10: Variable Stars",
+      "pdf_page": 134,
+      "search_topic": "RU Ursae Minoris discovery variable star designation"
+    },
+    {
+      "source_id": "T1003",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 2: Developing Knowledge",
+      "pdf_page": 23,
+      "search_topic": "RU Ursae Minoris discovery variable star designation"
+    },
+    {
+      "source_id": "T1004",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "18. Charting the Universe with Stars",
+      "pdf_page": 476,
+      "search_topic": "RU Ursae Minoris discovery variable star designation"
+    },
+    {
+      "source_id": "T1005",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 3: Hubble ’s Pioneering Study",
+      "pdf_page": 28,
+      "search_topic": "RU Ursae Minoris discovery variable star designation"
+    },
+    {
+      "source_id": "T1006",
+      "book_id": "77905d3f64fb9f74b4e024dfa1f522c6951dc9281739420d2100ea408da6c6a4",
+      "book_title": "Das Leben der Sterne. Teil I Von der Dunkelwolke zum Protostern (Matthias Heyssler)",
+      "author": "Not recorded",
+      "section_title": "2.3 Klassifikation der Sterne",
+      "pdf_page": 32,
+      "search_topic": "V* RU UMi SIMBAD identifiers"
+    },
+    {
+      "source_id": "T1007",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "2.6 Galaxies at High Redshifts",
+      "pdf_page": 94,
+      "search_topic": "V* RU UMi SIMBAD identifiers"
+    },
+    {
+      "source_id": "T1008",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 1.2 Astrobiology Goals: NASA Strategy and European Roadmap\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 40,
+      "search_topic": "V* RU UMi SIMBAD identifiers"
+    },
+    {
+      "source_id": "T1009",
+      "book_id": "955640222fbf03e47f71329a9f2f6e75f3aeec33f0f93166df703b324d15f647",
+      "book_title": "Solar Rotation",
+      "author": "Michele Cini",
+      "section_title": "6.2.3 Solar Differential Rotation Measured by Structures Identified in the mm Wavelength Range",
+      "pdf_page": 135,
+      "search_topic": "V* RU UMi SIMBAD identifiers"
+    },
+    {
+      "source_id": "T1010",
+      "book_id": "6fff9671fee661607ad2d07ecc8f6acedb19e11e0cab2143a7f2ced36a088daa",
+      "book_title": "978-3-319-26432-5",
+      "author": "Not recorded",
+      "section_title": "2.1 Introduction",
+      "pdf_page": 52,
+      "search_topic": "V* RU UMi SIMBAD identifiers"
+    },
+    {
+      "source_id": "T1011",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 474,
+      "search_topic": "TIC 153991851 Gaia crossmatch"
+    },
+    {
+      "source_id": "T1012",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "6.4 Hertzsprung–Russell (H–R) Diagram",
+      "pdf_page": 56,
+      "search_topic": "TIC 153991851 Gaia crossmatch"
+    },
+    {
+      "source_id": "T1013",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 473,
+      "search_topic": "TIC 153991851 Gaia crossmatch"
+    },
+    {
+      "source_id": "T1014",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 475,
+      "search_topic": "TIC 153991851 Gaia crossmatch"
+    },
+    {
+      "source_id": "T1015",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "2.3 Determining the Astronomical Unit (au)",
+      "pdf_page": 31,
+      "search_topic": "TIC 153991851 Gaia crossmatch"
+    },
+    {
+      "source_id": "T1016",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "9.1 Transverse Speed from Proper Motion Observations",
+      "pdf_page": 70,
+      "search_topic": "Gaia 1686621699950649344 proper motion"
+    },
+    {
+      "source_id": "T1017",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "10. Relativity",
+      "pdf_page": 285,
+      "search_topic": "Gaia 1686621699950649344 proper motion"
+    }
+  ],
+  "textbook_passages": []
+}

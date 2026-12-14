@@ -1,18 +1,72 @@
-# Python
+# Python and local environments
 __pycache__/
 *.py[cod]
 .venv/
+venv/
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
 
-# Local secrets
+# Credentials (never submit API keys)
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.p12
+*.pfx
 
-# Generated data and results
-data/raw/*
-data/processed/*
-results/
+# Regenerable or private datasets
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
 
-# Temporary files
+# Results are part of the submission. Do NOT ignore the whole results/ directory.
+# Retain original authored chapters, plans, summaries and curated citation metadata.
+# Do not distribute raw research passages, full request/response caches or PDFs.
+/results/**/research/
+/results/**/evidence.json
+/results/**/automatic_request.json
+/results/**/generation_result.json
+/results/**/numerical_evidence_candidates.json
+/results/**/automation_budget.json
+/results/**/class_demo_policy.json
+/results/**/request.json
+/results/**/response.json
+/results/**/raw/
+/results/**/pdfs/
+/results/**/*.pdf
+/results/**/*.html
+
+# Local diagnostics and installation leftovers
 *.tmp
-*.lo
+*.log
+*.bak
+*:Zone.Identifier
+upgrade_cosmic_discovery_*.py
+fix_cosmic_discovery_*.py
+
+# Curated metadata-only example files
+!/results/autonomous_discovery/comprehensive_discovery_001/evidence.json
+!/results/autonomous_discovery/comprehensive_discovery_001/comprehensive/chapter_001/evidence.json
+!/results/autonomous_discovery/comprehensive_discovery_001/comprehensive/chapter_002/evidence.json
+!/results/autonomous_discovery/comprehensive_discovery_001/comprehensive/chapter_003/evidence.json
+!/results/autonomous_discovery/comprehensive_discovery_001/comprehensive/chapter_004/evidence.json
+!/results/autonomous_discovery/summon_82b7b456d990/evidence.json
+!/results/autonomous_discovery/summon_832261989d29/evidence.json
+
+# Generated research caches and locks
+/data/scientific_source_cache/
+*.generation.lock

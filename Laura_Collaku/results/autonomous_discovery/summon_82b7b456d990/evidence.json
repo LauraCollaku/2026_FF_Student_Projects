@@ -1,0 +1,205 @@
+{
+  "selection": {
+    "main_id": "NGC  7789   875",
+    "simbad_oid": 104619,
+    "archive_type": "HB*",
+    "ra_deg": 359.42826905121996,
+    "dec_deg": 56.64907077114001,
+    "reference_count": 26,
+    "selection_method": "random_sky_region_and_candidate",
+    "catalogue_aliases": [
+      "Gaia DR3 1995009805037420672",
+      "Cl* NGC 7789      M     873",
+      "GEN# +2.77890875",
+      "NGC  7789   875",
+      "Cl* NGC 7789      G     216",
+      "[GVS98] 9978",
+      "Gaia DR2 1995009805037420672",
+      "[NMM2020] WOCS   6011"
+    ],
+    "source_server": "simbad.idia.ac.za",
+    "archive_profile": {
+      "oid": 104619,
+      "main_id": "NGC  7789   875",
+      "otype": "HB*",
+      "ra": 359.42826905121996,
+      "dec": 56.64907077114001,
+      "coo_err_maj": 0.007400000002235174,
+      "coo_err_min": 0.008100000210106373,
+      "coo_err_angle": 90,
+      "coo_wavelength": "O",
+      "coo_bibcode": "2020yCat.1350....0G",
+      "sp_type": "G9III",
+      "sp_bibcode": "2004Ap&SS.294..225B",
+      "plx_value": 0.495,
+      "plx_err": 0.010900000110268593,
+      "plx_bibcode": "2020yCat.1350....0G"
+    }
+  },
+  "submission_snapshot": true,
+  "scientifically_verified": false,
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Detection of Gravitational Redshift in Open Cluster Nondegenerate Stars.",
+        "doi": "10.3847/1538-4357/ac5a59",
+        "bibcode": "2022ApJ...929...29G",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "3D kinematics and age distribution of the Open Cluster population",
+        "doi": "10.1051/0004-6361/202039388",
+        "bibcode": "2021A&A...647A..19T",
+        "authors": [
+          {
+            "author_name": "Y. Tarricq"
+          },
+          {
+            "author_name": "C. Soubiran"
+          },
+          {
+            "author_name": "L. Casamiquela"
+          },
+          {
+            "author_name": "T. Cantat-Gaudin"
+          },
+          {
+            "author_name": "L. Chemin"
+          },
+          {
+            "author_name": "F. Anders"
+          },
+          {
+            "author_name": "T. Antoja"
+          },
+          {
+            "author_name": "M. Romero-Gómez"
+          },
+          {
+            "author_name": "F. Figueras"
+          },
+          {
+            "author_name": "C. Jordi"
+          },
+          {
+            "author_name": "A. Bragaglia"
+          },
+          {
+            "author_name": "L. Balaguer-Núñez"
+          },
+          {
+            "author_name": "R. Carrera"
+          },
+          {
+            "author_name": "A. Castro-Ginard"
+          },
+          {
+            "author_name": "A. Moitinho"
+          },
+          {
+            "author_name": "P. Ramos"
+          },
+          {
+            "author_name": "D. Bossini"
+          }
+        ],
+        "versioned_arxiv_id": "2012.04017v1",
+        "arxiv_id": "2012.04017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "The GALAH survey: tracing the Galactic disc with open clusters.",
+        "doi": "10.1093/mnras/stab471",
+        "bibcode": "2021MNRAS.503.3279S",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "An extension of the MILES library with derived T_eff_, log g, [Fe/H], and [{alpha}/Fe].",
+        "doi": "10.1093/mnras/stab076",
+        "bibcode": "2021MNRAS.505.4496G",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "Clusters and mirages: cataloguing stellar aggregates in the Milky Way.",
+        "doi": "10.1051/0004-6361/201936691",
+        "bibcode": "2020A&A...633A..99C",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "To use or not to use synthetic stellar spectra in population synthesis models?",
+        "doi": "10.1093/mnras/stz3023",
+        "bibcode": "2020MNRAS.491.2025C",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Painting a portrait of the Galactic disc with its stellar clusters.",
+        "doi": "10.1051/0004-6361/202038192",
+        "bibcode": "2020A&A...640A...1C",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P8",
+      "publication": {
+        "title": "WIYN Open Cluster study. LXXXII. Radial-velocity measurements and spectroscopic binary orbits in the open cluster NGC 7789.",
+        "doi": "10.3847/1538-3881/abad3b",
+        "bibcode": "2020AJ....160..169N",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "A Gaia DR2 view of the open cluster population in the Milky Way.",
+        "doi": "10.1051/0004-6361/201833476",
+        "bibcode": "2018A&A...618A..93C",
+        "year": "2018",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P10",
+      "publication": {
+        "title": "Memberships, distances, and proper motions of the open clusters NGC 2112, NGC 2477, NGC 7789, and Collinder 261 from Gaia-DR2.",
+        "doi": "10.1088/1538-3873/aae0d2",
+        "bibcode": "2018PASP..130l4101G",
+        "year": "2018",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ]
+}

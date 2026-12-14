@@ -1,0 +1,196 @@
+{
+  "selection": {
+    "main_id": "*   2 Hya",
+    "simbad_oid": 1095453,
+    "archive_type": "EB*",
+    "ra_deg": 126.61335804596419,
+    "dec_deg": -3.9874303180216666,
+    "reference_count": 101,
+    "selection_method": "random_sky_region_and_candidate",
+    "catalogue_aliases": [
+      "TIC 169051549",
+      "Gaia DR3 3066501100524306176",
+      "HIP 41375",
+      "*   2 Hya",
+      "PLX 2008",
+      "BD-03  2345",
+      "BDS  4606 A",
+      "CCDM J08265-0359A",
+      "CSI-03  2345  1",
+      "CSV 100957",
+      "GC 11523",
+      "GCRV  5572",
+      "GEN# +1.00071297",
+      "GSC 04857-02152",
+      "HD  71297",
+      "HIC  41375",
+      "HR  3321",
+      "IDS 08215-0340 A",
+      "IRAS 08239-0349",
+      "N30 1963",
+      "NSV  4080",
+      "PPM 191345",
+      "ROT  1339",
+      "SAO 135916",
+      "SKY# 16041",
+      "SV* ZI   699",
+      "TD1 12434",
+      "TYC 4857-2152-1",
+      "UBV    8057",
+      "UBV M  14321",
+      "V* LM Hya",
+      "YZ  93  3234",
+      "2MASS J08262720-0359147",
+      "PLX 2008.00",
+      "1RXS J082626.1-035906",
+      "WDS J08265-0359A",
+      "Renson 19710",
+      "BD-03  2345A",
+      "uvby98 100071297",
+      "WEB  8003",
+      "Gaia DR2 3066501100524306176"
+    ],
+    "source_server": "simbad.idia.ac.za",
+    "archive_profile": {
+      "oid": 1095453,
+      "main_id": "*   2 Hya",
+      "otype": "EB*",
+      "ra": 126.61335804596419,
+      "dec": -3.9874303180216666,
+      "coo_err_maj": 0.5967000126838684,
+      "coo_err_min": 0.4478999972343445,
+      "coo_err_angle": 90,
+      "coo_wavelength": "O",
+      "coo_bibcode": "2020yCat.1350....0G",
+      "sp_type": "F0VmA6",
+      "sp_bibcode": "1995ApJS...99..135A",
+      "plx_value": 21.4398,
+      "plx_err": 0.7793999910354614,
+      "plx_bibcode": "2020yCat.1350....0G"
+    }
+  },
+  "submission_snapshot": true,
+  "scientifically_verified": false,
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Binarity and beyond in A stars - I. Survey description and first results of VLTI/GRAVITY observations of VAST targets with high {\\em Gaia-Hipparcos} accelerations.",
+        "doi": "10.1093/mnras/stad872",
+        "bibcode": "2023MNRAS.521.5232W",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+        "doi": "10.1093/mnras/stab3119",
+        "bibcode": "2022MNRAS.509.1912O",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Spectroscopic study of five SB1 stars with CP components.",
+        "doi": "10.1093/mnras/stac1723",
+        "bibcode": "2022MNRAS.515.4350C",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P8",
+      "publication": {
+        "title": "Revisiting bright δ Scuti stars and their period-luminosity relation with TESS and Gaia DR3.",
+        "doi": "10.1093/mnras/stac2132",
+        "bibcode": "2022MNRAS.516.2080B",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "Gaia Early Data Release 3. The Gaia Catalogue of Nearby Stars.",
+        "doi": "10.1051/0004-6361/202039498",
+        "bibcode": "2021A&A...649A...6G",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P10",
+      "publication": {
+        "title": "The Hipparcos-Gaia Catalog of Accelerations: Gaia EDR3 edition.",
+        "doi": "10.3847/1538-4365/abf93c",
+        "bibcode": "2021ApJS..254...42B",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ]
+}

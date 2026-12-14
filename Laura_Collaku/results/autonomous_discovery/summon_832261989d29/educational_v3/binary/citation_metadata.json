@@ -1,0 +1,274 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Hidden Companions to Intermediate-mass Stars. XV. Discovery of a 1.2{\\em M}_⊙_, 8.4 au Companion to the {\\em δ} Scuti star HIP 41375 = 2 Hydrae.",
+        "doi": "10.3847/2515-5172/ad25eb",
+        "bibcode": "2024RNAAS...8...42W",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "Testing different methods for atmospheric parameters determination. The case study of the Am star HD\\,71297",
+        "doi": "10.1093/mnras/stt416",
+        "bibcode": "2013MNRAS.431.3258C",
+        "authors": [
+          {
+            "author_name": "G. Catanzaro"
+          },
+          {
+            "author_name": "V. Ripepi"
+          },
+          {
+            "author_name": "H. Bruntt"
+          }
+        ],
+        "versioned_arxiv_id": "1303.1017v1",
+        "arxiv_id": "1303.1017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "Speckle Interferometry at SOAR Telescope in 2023.",
+        "doi": "10.3847/1538-3881/ad4d56",
+        "bibcode": "2024AJ....168...28T",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "Two newly identified eclipsing binaries in open cluster NGC 3532.",
+        "doi": "10.1093/mnras/stab3119",
+        "bibcode": "2022MNRAS.509.1912O",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Spectroscopic study of five SB1 stars with CP components.",
+        "doi": "10.1093/mnras/stac1723",
+        "bibcode": "2022MNRAS.515.4350C",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "Gaia Early Data Release 3. The Gaia Catalogue of Nearby Stars.",
+        "doi": "10.1051/0004-6361/202039498",
+        "bibcode": "2021A&A...649A...6G",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T4001",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "22.3 Free-Fall Timescale and the Galactic Star-Formation Rate",
+      "pdf_page": 180,
+      "search_topic": "binary star formation and fragmentation"
+    },
+    {
+      "source_id": "T4002",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "11.6 The Formation of Spiral Arms",
+      "pdf_page": 554,
+      "search_topic": "binary star formation and fragmentation"
+    },
+    {
+      "source_id": "T4003",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "19. Star and Planet Formation",
+      "pdf_page": 490,
+      "search_topic": "binary star formation and fragmentation"
+    },
+    {
+      "source_id": "T4004",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "2.1.2 Solar System Formation",
+      "pdf_page": 53,
+      "search_topic": "binary star formation and fragmentation"
+    },
+    {
+      "source_id": "T4005",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "9.7 The Formation of Population III Stars",
+      "pdf_page": 470,
+      "search_topic": "binary star formation and fragmentation"
+    },
+    {
+      "source_id": "T4006",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.3 Eclipsing Binaries",
+      "pdf_page": 79,
+      "search_topic": "detached semidetached and contact binaries"
+    },
+    {
+      "source_id": "T4007",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.4 Mass–Luminosity Scaling from Astrometric and Eclipsing Binaries",
+      "pdf_page": 80,
+      "search_topic": "detached semidetached and contact binaries"
+    },
+    {
+      "source_id": "T4008",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "2.3.1 The Single Degenerate Versus Double GenerateChannel",
+      "pdf_page": 42,
+      "search_topic": "detached semidetached and contact binaries"
+    },
+    {
+      "source_id": "T4009",
+      "book_id": "7d9c4d3bbcb3b1674f245fa915b7608b54c6325a1c67ef57a5736f78ed0fbde7",
+      "book_title": "Eruptions on the Sun",
+      "author": "Not recorded",
+      "section_title": "11.2 Morphology and Kinematics of CMEs",
+      "pdf_page": 319,
+      "search_topic": "detached semidetached and contact binaries"
+    },
+    {
+      "source_id": "T4010",
+      "book_id": "2cde7c9c86f56b5e6cfa075b6bab1dc6c2d1ec3f551ebabc9cf9392806e35d3e",
+      "book_title": "The Magnetic Solar System",
+      "author": "Not recorded",
+      "section_title": "4.7.5 Distribution Functions of Protons",
+      "pdf_page": 177,
+      "search_topic": "detached semidetached and contact binaries"
+    },
+    {
+      "source_id": "T4011",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "4. Gravitational Two-Body Problem",
+      "pdf_page": 113,
+      "search_topic": "eclipse geometry and light curves"
+    },
+    {
+      "source_id": "T4012",
+      "book_id": "450b4623c983a40f41b413499ac396ad173badc3dda11270b73146dbf781a437",
+      "book_title": "_OceanofPDF.com_The_Spiral_Galaxy_M33_-_P_Hodge",
+      "author": "Not recorded",
+      "section_title": "Chapter 10: Variable Stars",
+      "pdf_page": 126,
+      "search_topic": "eclipse geometry and light curves"
+    },
+    {
+      "source_id": "T4013",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 435,
+      "search_topic": "eclipse geometry and light curves"
+    },
+    {
+      "source_id": "T4014",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "7. Cosimo’s Stars",
+      "pdf_page": 115,
+      "search_topic": "eclipse geometry and light curves"
+    },
+    {
+      "source_id": "T4015",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "6.2.2 Star Spots",
+      "pdf_page": 145,
+      "search_topic": "eclipse geometry and light curves"
+    },
+    {
+      "source_id": "T4016",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.1 Visual (Astrometric) Binaries",
+      "pdf_page": 76,
+      "search_topic": "binary mass ratio"
+    },
+    {
+      "source_id": "T4017",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.2 Spectroscopic Binaries",
+      "pdf_page": 78,
+      "search_topic": "binary mass ratio"
+    },
+    {
+      "source_id": "T4018",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "4. Gravitational Two-Body Problem",
+      "pdf_page": 108,
+      "search_topic": "binary mass ratio"
+    },
+    {
+      "source_id": "T4019",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "19.5 Chandrasekhar Limit for White-Dwarf Mass: M < 1.4M[sub(odot)]",
+      "pdf_page": 150,
+      "search_topic": "binary mass ratio"
+    },
+    {
+      "source_id": "T4020",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "6. Gravitational Three-Body Problem",
+      "pdf_page": 145,
+      "search_topic": "binary mass ratio"
+    }
+  ],
+  "textbook_passages": []
+}

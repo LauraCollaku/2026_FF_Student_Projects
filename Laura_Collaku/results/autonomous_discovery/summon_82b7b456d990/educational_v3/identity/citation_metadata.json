@@ -1,0 +1,282 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "Detection of Gravitational Redshift in Open Cluster Nondegenerate Stars.",
+        "doi": "10.3847/1538-4357/ac5a59",
+        "bibcode": "2022ApJ...929...29G",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "3D kinematics and age distribution of the Open Cluster population",
+        "doi": "10.1051/0004-6361/202039388",
+        "bibcode": "2021A&A...647A..19T",
+        "authors": [
+          {
+            "author_name": "Y. Tarricq"
+          },
+          {
+            "author_name": "C. Soubiran"
+          },
+          {
+            "author_name": "L. Casamiquela"
+          },
+          {
+            "author_name": "T. Cantat-Gaudin"
+          },
+          {
+            "author_name": "L. Chemin"
+          },
+          {
+            "author_name": "F. Anders"
+          },
+          {
+            "author_name": "T. Antoja"
+          },
+          {
+            "author_name": "M. Romero-Gómez"
+          },
+          {
+            "author_name": "F. Figueras"
+          },
+          {
+            "author_name": "C. Jordi"
+          },
+          {
+            "author_name": "A. Bragaglia"
+          },
+          {
+            "author_name": "L. Balaguer-Núñez"
+          },
+          {
+            "author_name": "R. Carrera"
+          },
+          {
+            "author_name": "A. Castro-Ginard"
+          },
+          {
+            "author_name": "A. Moitinho"
+          },
+          {
+            "author_name": "P. Ramos"
+          },
+          {
+            "author_name": "D. Bossini"
+          }
+        ],
+        "versioned_arxiv_id": "2012.04017v1",
+        "arxiv_id": "2012.04017"
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "The GALAH survey: tracing the Galactic disc with open clusters.",
+        "doi": "10.1093/mnras/stab471",
+        "bibcode": "2021MNRAS.503.3279S",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "An extension of the MILES library with derived T_eff_, log g, [Fe/H], and [{alpha}/Fe].",
+        "doi": "10.1093/mnras/stab076",
+        "bibcode": "2021MNRAS.505.4496G",
+        "year": "2021",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "Clusters and mirages: cataloguing stellar aggregates in the Milky Way.",
+        "doi": "10.1051/0004-6361/201936691",
+        "bibcode": "2020A&A...633A..99C",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "To use or not to use synthetic stellar spectra in population synthesis models?",
+        "doi": "10.1093/mnras/stz3023",
+        "bibcode": "2020MNRAS.491.2025C",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "Painting a portrait of the Galactic disc with its stellar clusters.",
+        "doi": "10.1051/0004-6361/202038192",
+        "bibcode": "2020A&A...640A...1C",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "A Gaia DR2 view of the open cluster population in the Milky Way.",
+        "doi": "10.1051/0004-6361/201833476",
+        "bibcode": "2018A&A...618A..93C",
+        "year": "2018",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T1001",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "Chapter",
+      "pdf_page": 54,
+      "search_topic": "physical nature and significance"
+    },
+    {
+      "source_id": "T1002",
+      "book_id": "bf1cb22a4c56be6f4a733f3c1250e57161019854dd254e0a51b2a579412ab1fa",
+      "book_title": "Handbook of Astrobiology",
+      "author": "Vera M. Kolb",
+      "section_title": "Chapter 4.3 Organic Molecules in Meteorites and Their Astrobiological Significance\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "pdf_page": 215,
+      "search_topic": "physical nature and significance"
+    },
+    {
+      "source_id": "T1003",
+      "book_id": "76b8263dcda5db0ece7d4504885b97445033df5699f770fb1c5d58382d991fcf",
+      "book_title": "Waves, Particles and Fields",
+      "author": "Anthony C. Fischer-Cripps;",
+      "section_title": "7.7 Significance of the Schrödinger Equation",
+      "pdf_page": 142,
+      "search_topic": "physical nature and significance"
+    },
+    {
+      "source_id": "T1004",
+      "book_id": "76b8263dcda5db0ece7d4504885b97445033df5699f770fb1c5d58382d991fcf",
+      "book_title": "Waves, Particles and Fields",
+      "author": "Anthony C. Fischer-Cripps;",
+      "section_title": "10.3 Antimatter",
+      "pdf_page": 223,
+      "search_topic": "physical nature and significance"
+    },
+    {
+      "source_id": "T1005",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "13. Alien Worlds",
+      "pdf_page": 219,
+      "search_topic": "physical nature and significance"
+    },
+    {
+      "source_id": "T1006",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "1.4.2 Cosmology",
+      "pdf_page": 38,
+      "search_topic": "verified history and catalogue identity"
+    },
+    {
+      "source_id": "T1007",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 261,
+      "search_topic": "verified history and catalogue identity"
+    },
+    {
+      "source_id": "T1008",
+      "book_id": "2cde7c9c86f56b5e6cfa075b6bab1dc6c2d1ec3f551ebabc9cf9392806e35d3e",
+      "book_title": "The Magnetic Solar System",
+      "author": "Not recorded",
+      "section_title": "The Discovery of Sunspots",
+      "pdf_page": 316,
+      "search_topic": "verified history and catalogue identity"
+    },
+    {
+      "source_id": "T1009",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 243,
+      "search_topic": "verified history and catalogue identity"
+    },
+    {
+      "source_id": "T1010",
+      "book_id": "2cde7c9c86f56b5e6cfa075b6bab1dc6c2d1ec3f551ebabc9cf9392806e35d3e",
+      "book_title": "The Magnetic Solar System",
+      "author": "Not recorded",
+      "section_title": "Solar Eclipses, the Discovery of the Solar Corona and Solar Gas Clouds",
+      "pdf_page": 319,
+      "search_topic": "verified history and catalogue identity"
+    },
+    {
+      "source_id": "T1011",
+      "book_id": "be761773a802ffe5a0c56c4cf51ee9805d7f32f352842311e12807e253092688",
+      "book_title": "Dark Energy: Observational and Theoretical Approaches",
+      "author": "Pilar Ruiz-Lapuente",
+      "section_title": "5.2.1 First results",
+      "pdf_page": 180,
+      "search_topic": "published properties and uncertainty"
+    },
+    {
+      "source_id": "T1012",
+      "book_id": "be761773a802ffe5a0c56c4cf51ee9805d7f32f352842311e12807e253092688",
+      "book_title": "Dark Energy: Observational and Theoretical Approaches",
+      "author": "Pilar Ruiz-Lapuente",
+      "section_title": "7.1 Current results from SN Ia cosmology",
+      "pdf_page": 222,
+      "search_topic": "published properties and uncertainty"
+    },
+    {
+      "source_id": "T1013",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 207,
+      "search_topic": "published properties and uncertainty"
+    },
+    {
+      "source_id": "T1014",
+      "book_id": "be761773a802ffe5a0c56c4cf51ee9805d7f32f352842311e12807e253092688",
+      "book_title": "Dark Energy: Observational and Theoretical Approaches",
+      "author": "Pilar Ruiz-Lapuente",
+      "section_title": "6.3.3.1 Dust",
+      "pdf_page": 203,
+      "search_topic": "published properties and uncertainty"
+    },
+    {
+      "source_id": "T1015",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "2.2.3 Motion and General Relativity",
+      "pdf_page": 57,
+      "search_topic": "published properties and uncertainty"
+    }
+  ],
+  "textbook_passages": []
+}

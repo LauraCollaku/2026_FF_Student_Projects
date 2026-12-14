@@ -1,0 +1,77 @@
+[
+  {
+    "source_id": "P1",
+    "title": "A long-term photometric study of the near-contact binary RU Ursae  Minoris.",
+    "doi": "10.1086/589976",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.1086/589976/pdf",
+    "pdf_pages": 10,
+    "sha256": "34e3bf7c66d20af6baa6fc36d980800dae1edbd51152a69bad1743251fea626e"
+  },
+  {
+    "source_id": "P2",
+    "title": "The near-contact binary RU Ursae Minoris.",
+    "doi": "10.1093/pasj/58.2.361",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P3",
+    "title": "A Photometric study of the near-contact system RU Ursae Minoris.",
+    "doi": "10.1051/0004-6361:20010178",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P4",
+    "title": "Detection of Semidetached Eclipsing Binaries from TESS.",
+    "doi": "10.3847/1538-3881/adb846",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-3881/adb846/pdf",
+    "pdf_pages": 10,
+    "sha256": "1ea81e1424a8a4b1367d7281b34ded08367a5ed928937d2bc8a0275b6914f557"
+  },
+  {
+    "source_id": "P5",
+    "title": "Detection of Contact Binary Candidates Observed By TESS Using the Autoencoder Neural Network.",
+    "doi": "10.3847/1538-3881/ad3048",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-3881/ad3048/pdf",
+    "pdf_pages": 14,
+    "sha256": "a355b66caa67e1e76689e244ea678c34f67c67d7ac9c49f6aa88bdafc3e5758d"
+  },
+  {
+    "source_id": "P6",
+    "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+    "doi": "10.1051/0004-6361/202245330",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P7",
+    "title": "TESS Eclipsing Binary stars. I. Short-cadence observations of 4584 eclipsing binaries in sectors 1-26.",
+    "doi": "10.3847/1538-4365/ac324a",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4365/ac324a/pdf",
+    "pdf_pages": 22,
+    "sha256": "b80d27faa008e72f4eb7c1bd47b5d58fbc985ab022039c428312bca53a4f2550"
+  },
+  {
+    "source_id": "P8",
+    "title": "Evolutionary inference and statistical constraints on Algols including SD2-type near contact binaries.",
+    "doi": "10.1093/mnras/stac037",
+    "status": "abstract_or_metadata_only"
+  },
+  {
+    "source_id": "P9",
+    "title": "HT Lyn and IR Lyn: Two Semi-detached-type Near-contact Binaries with Stable Orbital Period.",
+    "doi": "10.1088/1674-4527/ac93d4",
+    "status": "matched_pdf_text",
+    "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ac93d4/pdf",
+    "pdf_pages": 16,
+    "sha256": "a93e08ab0a5282de744058d5794aa1fab1938abf52c66d283000125d60372283"
+  },
+  {
+    "source_id": "P10",
+    "title": "Semidetached double-lined eclipsing binaries: Stellar parameters and rare classes.",
+    "doi": "10.1093/mnras/stz3363",
+    "status": "abstract_or_metadata_only"
+  }
+]

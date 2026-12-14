@@ -1,0 +1,297 @@
+{
+  "publications": [
+    {
+      "source_id": "P1",
+      "publication": {
+        "title": "A long-term photometric study of the near-contact binary RU Ursae  Minoris.",
+        "doi": "10.1086/589976",
+        "bibcode": "2008PASP..120..720L",
+        "year": "2008",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P2",
+      "publication": {
+        "title": "The near-contact binary RU Ursae Minoris.",
+        "doi": "10.1093/pasj/58.2.361",
+        "bibcode": "2006PASJ...58..361Z",
+        "year": "2006",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P3",
+      "publication": {
+        "title": "A Photometric study of the near-contact system RU Ursae Minoris.",
+        "doi": "10.1051/0004-6361:20010178",
+        "bibcode": "2001A&A...369..960M",
+        "year": "2001",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P4",
+      "publication": {
+        "title": "Detection of Semidetached Eclipsing Binaries from TESS.",
+        "doi": "10.3847/1538-3881/adb846",
+        "bibcode": "2025AJ....169..202D",
+        "year": "2025",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P5",
+      "publication": {
+        "title": "Detection of Contact Binary Candidates Observed By TESS Using the Autoencoder Neural Network.",
+        "doi": "10.3847/1538-3881/ad3048",
+        "bibcode": "2024AJ....167..192D",
+        "year": "2024",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P6",
+      "publication": {
+        "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+        "doi": "10.1051/0004-6361/202245330",
+        "bibcode": "2023A&A...674A..16M",
+        "year": "2023",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P7",
+      "publication": {
+        "title": "TESS Eclipsing Binary stars. I. Short-cadence observations of 4584 eclipsing binaries in sectors 1-26.",
+        "doi": "10.3847/1538-4365/ac324a",
+        "bibcode": "2022ApJS..258...16P",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P8",
+      "publication": {
+        "title": "Evolutionary inference and statistical constraints on Algols including SD2-type near contact binaries.",
+        "doi": "10.1093/mnras/stac037",
+        "bibcode": "2022MNRAS.511..488W",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P9",
+      "publication": {
+        "title": "HT Lyn and IR Lyn: Two Semi-detached-type Near-contact Binaries with Stable Orbital Period.",
+        "doi": "10.1088/1674-4527/ac93d4",
+        "bibcode": "2022RAA....22k5015M",
+        "year": "2022",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    },
+    {
+      "source_id": "P10",
+      "publication": {
+        "title": "Semidetached double-lined eclipsing binaries: Stellar parameters and rare classes.",
+        "doi": "10.1093/mnras/stz3363",
+        "bibcode": "2020MNRAS.491.5489M",
+        "year": "2020",
+        "versioned_arxiv_id": null,
+        "arxiv_id": null
+      }
+    }
+  ],
+  "textbooks": [
+    {
+      "source_id": "T3001",
+      "book_id": "77905d3f64fb9f74b4e024dfa1f522c6951dc9281739420d2100ea408da6c6a4",
+      "book_title": "Das Leben der Sterne. Teil I Von der Dunkelwolke zum Protostern (Matthias Heyssler)",
+      "author": "Not recorded",
+      "section_title": "2.2.1 Helligkeit und Leuchtkraft",
+      "pdf_page": 20,
+      "search_topic": "RU UMi 3.5336 parallax catalogue provenance"
+    },
+    {
+      "source_id": "T3002",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 515,
+      "search_topic": "RU UMi 3.5336 parallax catalogue provenance"
+    },
+    {
+      "source_id": "T3003",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "11. Great Balls of Fire",
+      "pdf_page": 191,
+      "search_topic": "RU UMi 3.5336 parallax catalogue provenance"
+    },
+    {
+      "source_id": "T3004",
+      "book_id": "a1bd5d952942b4b1e70fca6eefbf4e5cfd168f0dac4e066facecab1fceade4ed",
+      "book_title": "Calculating the Cosmos",
+      "author": "Ian Stewart",
+      "section_title": "16. The Cosmic Egg",
+      "pdf_page": 273,
+      "search_topic": "RU UMi 3.5336 parallax catalogue provenance"
+    },
+    {
+      "source_id": "T3005",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "2.2 Trigonometric Parallax",
+      "pdf_page": 30,
+      "search_topic": "RU UMi 3.5336 parallax catalogue provenance"
+    },
+    {
+      "source_id": "T3006",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.1 Visual (Astrometric) Binaries",
+      "pdf_page": 76,
+      "search_topic": "2020yCat.1350....0G astrometric units"
+    },
+    {
+      "source_id": "T3007",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.4 Mass–Luminosity Scaling from Astrometric and Eclipsing Binaries",
+      "pdf_page": 80,
+      "search_topic": "2020yCat.1350....0G astrometric units"
+    },
+    {
+      "source_id": "T3008",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "9.1 Transverse Speed from Proper Motion Observations",
+      "pdf_page": 70,
+      "search_topic": "2020yCat.1350....0G astrometric units"
+    },
+    {
+      "source_id": "T3009",
+      "book_id": "8e61351f8d072aebc7aeed8392c04abc566ff51488f7000166193e7b0fc12b65",
+      "book_title": "473011_1_En_Print.indd",
+      "author": "U6fonter",
+      "section_title": "5.4 Other Minima and Maxima of Solar Activity",
+      "pdf_page": 133,
+      "search_topic": "2020yCat.1350....0G astrometric units"
+    },
+    {
+      "source_id": "T3010",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 475,
+      "search_topic": "Gaia 1686621699950649344 astrometric diagnostics"
+    },
+    {
+      "source_id": "T3011",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "10.1 Visual (Astrometric) Binaries",
+      "pdf_page": 75,
+      "search_topic": "Gaia 1686621699950649344 astrometric diagnostics"
+    },
+    {
+      "source_id": "T3012",
+      "book_id": "7397c733c44846ddc2b63f1df057ca4e2f0aff15e98577bfaf120b0ceaa73544",
+      "book_title": "Dark Energy: Theory and Observations",
+      "author": "Luca Amendola, Shinji Tsujikawa",
+      "section_title": "14.6.5 Comparing luminosity and angular diameter distance",
+      "pdf_page": 441,
+      "search_topic": "Gaia 1686621699950649344 astrometric diagnostics"
+    },
+    {
+      "source_id": "T3013",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 474,
+      "search_topic": "Gaia 1686621699950649344 astrometric diagnostics"
+    },
+    {
+      "source_id": "T3014",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "6.4 Hertzsprung–Russell (H–R) Diagram",
+      "pdf_page": 55,
+      "search_topic": "Gaia 1686621699950649344 astrometric diagnostics"
+    },
+    {
+      "source_id": "T3015",
+      "book_id": "e491f194329e252ce773db9e76ed254071a1c4214c622ee415ec08f892326019",
+      "book_title": "Fundamentals of Astrophysics (Stan Owocki) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "9.1 Transverse Speed from Proper Motion Observations",
+      "pdf_page": 71,
+      "search_topic": "RU UMi parallax photocentre motion"
+    },
+    {
+      "source_id": "T3016",
+      "book_id": "f872692061c88706630b1a9fe5420cbb7ac2d017f738ca5424da57ce8b375936",
+      "book_title": "Principles of Astrophysics",
+      "author": "Charles Keeton",
+      "section_title": "Chapter",
+      "pdf_page": 58,
+      "search_topic": "RU UMi parallax photocentre motion"
+    },
+    {
+      "source_id": "T3017",
+      "book_id": "285076a59d394a540915a28a566a74b51db1feea54607d59bd3738f2823d4df1",
+      "book_title": "Galaxy Formation and Evolution.",
+      "author": "Houjun Mo, Frank van den Bosch, Simon White.",
+      "section_title": "2.1.3 Distance Measurements",
+      "pdf_page": 54,
+      "search_topic": "RU UMi parallax photocentre motion"
+    },
+    {
+      "source_id": "T3018",
+      "book_id": "b9eb28c2a3e6ffdbcca02971c019dc38a77ce5ec9a994f7519b5a939844b6e9b",
+      "book_title": "Cosmology the origin and evolution of cosmic structure (Prof Peter Coles, Francesco Lucchin, F. Lucchin etc.) (Z-Library)",
+      "author": "Not recorded",
+      "section_title": "Relevant textbook pages",
+      "pdf_page": 102,
+      "search_topic": "RU UMi parallax photocentre motion"
+    },
+    {
+      "source_id": "T3019",
+      "book_id": "be761773a802ffe5a0c56c4cf51ee9805d7f32f352842311e12807e253092688",
+      "book_title": "Dark Energy: Observational and Theoretical Approaches",
+      "author": "Pilar Ruiz-Lapuente",
+      "section_title": "5.3 Shifting to the infrared",
+      "pdf_page": 189,
+      "search_topic": "2MASS J13385680+6948111 infrared photometry"
+    },
+    {
+      "source_id": "T3020",
+      "book_id": "a1ccb5f9fbf265511ee699b832a0294d45ef47df21b8ed154189973371dac50b",
+      "book_title": "_OceanofPDF.com_Physics_and_Evolution_of_Supernova_Remnants_-_Jacco_Vink",
+      "author": "Not recorded",
+      "section_title": "7.6 Infrared Observations of Supernova Remnants",
+      "pdf_page": 208,
+      "search_topic": "2MASS J13385680+6948111 infrared photometry"
+    }
+  ],
+  "textbook_passages": []
+}

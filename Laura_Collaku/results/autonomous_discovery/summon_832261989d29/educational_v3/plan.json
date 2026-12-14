@@ -1,0 +1,280 @@
+{
+  "version": 3,
+  "object": "*   2 Hya",
+  "profile": "binary",
+  "classification_verified": false,
+  "review_required": true,
+  "candidate_extra_topics": [],
+  "chapters": [
+    {
+      "id": "identity",
+      "title": "Meet *   2 Hya",
+      "concepts": [
+        "physical nature and significance",
+        "verified history and catalogue identity",
+        "published properties and uncertainty"
+      ],
+      "theory_queries": [
+        "physical nature and significance",
+        "verified history and catalogue identity",
+        "published properties and uncertainty"
+      ],
+      "learning_objectives": [
+        "Explain and apply physical nature and significance",
+        "Explain and apply verified history and catalogue identity",
+        "Explain and apply published properties and uncertainty"
+      ],
+      "prerequisites": [],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "orientation"
+    },
+    {
+      "id": "gravity",
+      "title": "Gravity and orbital motion",
+      "concepts": [
+        "Newtonian gravitation",
+        "centre of mass",
+        "Kepler laws and orbital energy",
+        "angular momentum"
+      ],
+      "theory_queries": [
+        "Newtonian gravitation",
+        "centre of mass",
+        "Kepler laws and orbital energy",
+        "angular momentum"
+      ],
+      "learning_objectives": [
+        "Explain and apply Newtonian gravitation",
+        "Explain and apply centre of mass",
+        "Explain and apply Kepler laws and orbital energy",
+        "Explain and apply angular momentum"
+      ],
+      "prerequisites": [
+        "identity"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "stellar_birth",
+      "title": "The birth of stars",
+      "concepts": [
+        "molecular clouds",
+        "gravitational collapse and Jeans instability",
+        "protostellar accretion",
+        "stellar formation"
+      ],
+      "theory_queries": [
+        "molecular clouds",
+        "gravitational collapse and Jeans instability",
+        "protostellar accretion",
+        "stellar formation"
+      ],
+      "learning_objectives": [
+        "Explain and apply molecular clouds",
+        "Explain and apply gravitational collapse and Jeans instability",
+        "Explain and apply protostellar accretion",
+        "Explain and apply stellar formation"
+      ],
+      "prerequisites": [
+        "identity",
+        "gravity"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "binary",
+      "title": "Binary stars and eclipses",
+      "concepts": [
+        "binary star formation and fragmentation",
+        "detached semidetached and contact binaries",
+        "eclipse geometry and light curves",
+        "binary mass ratio"
+      ],
+      "theory_queries": [
+        "binary star formation and fragmentation",
+        "detached semidetached and contact binaries",
+        "eclipse geometry and light curves",
+        "binary mass ratio"
+      ],
+      "learning_objectives": [
+        "Explain and apply binary star formation and fragmentation",
+        "Explain and apply detached semidetached and contact binaries",
+        "Explain and apply eclipse geometry and light curves",
+        "Explain and apply binary mass ratio"
+      ],
+      "prerequisites": [
+        "gravity",
+        "stellar_birth"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "stellar_structure",
+      "title": "Inside a star",
+      "concepts": [
+        "stellar plasma and equation of state",
+        "hydrostatic equilibrium",
+        "stellar structure equations",
+        "radiative and convective energy transport"
+      ],
+      "theory_queries": [
+        "stellar plasma and equation of state",
+        "hydrostatic equilibrium",
+        "stellar structure equations",
+        "radiative and convective energy transport"
+      ],
+      "learning_objectives": [
+        "Explain and apply stellar plasma and equation of state",
+        "Explain and apply hydrostatic equilibrium",
+        "Explain and apply stellar structure equations",
+        "Explain and apply radiative and convective energy transport"
+      ],
+      "prerequisites": [
+        "stellar_birth",
+        "binary"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "stellar_nuclear",
+      "title": "Stellar chemistry and nuclear energy",
+      "concepts": [
+        "elemental abundances and ionisation",
+        "binding energy and nuclear reaction rates",
+        "proton proton chain",
+        "CNO cycle",
+        "later burning stages where relevant"
+      ],
+      "theory_queries": [
+        "elemental abundances and ionisation",
+        "binding energy and nuclear reaction rates",
+        "proton proton chain",
+        "CNO cycle",
+        "later burning stages where relevant"
+      ],
+      "learning_objectives": [
+        "Explain and apply elemental abundances and ionisation",
+        "Explain and apply binding energy and nuclear reaction rates",
+        "Explain and apply proton proton chain",
+        "Explain and apply CNO cycle",
+        "Explain and apply later burning stages where relevant"
+      ],
+      "prerequisites": [
+        "binary",
+        "stellar_structure"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "radiation",
+      "title": "Light and matter",
+      "concepts": [
+        "thermal radiation and Planck law",
+        "atomic transitions and spectral lines",
+        "Doppler effect and spectroscopy",
+        "radiative transfer and extinction"
+      ],
+      "theory_queries": [
+        "thermal radiation and Planck law",
+        "atomic transitions and spectral lines",
+        "Doppler effect and spectroscopy",
+        "radiative transfer and extinction"
+      ],
+      "learning_objectives": [
+        "Explain and apply thermal radiation and Planck law",
+        "Explain and apply atomic transitions and spectral lines",
+        "Explain and apply Doppler effect and spectroscopy",
+        "Explain and apply radiative transfer and extinction"
+      ],
+      "prerequisites": [
+        "stellar_structure",
+        "stellar_nuclear"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "stellar_evolution",
+      "title": "Stellar evolution and fate",
+      "concepts": [
+        "Hertzsprung Russell diagram",
+        "mass dependent stellar evolution",
+        "stellar lifetimes and remnants"
+      ],
+      "theory_queries": [
+        "Hertzsprung Russell diagram",
+        "mass dependent stellar evolution",
+        "stellar lifetimes and remnants"
+      ],
+      "learning_objectives": [
+        "Explain and apply Hertzsprung Russell diagram",
+        "Explain and apply mass dependent stellar evolution",
+        "Explain and apply stellar lifetimes and remnants"
+      ],
+      "prerequisites": [
+        "stellar_nuclear",
+        "radiation"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "observations",
+      "title": "How astronomers study this object",
+      "concepts": [
+        "instrumentation and detection methods",
+        "actual available observations and data products",
+        "uncertainty propagation and selection effects",
+        "worked interpretation of published measurements"
+      ],
+      "theory_queries": [
+        "instrumentation and detection methods",
+        "actual available observations and data products",
+        "uncertainty propagation and selection effects",
+        "worked interpretation of published measurements"
+      ],
+      "learning_objectives": [
+        "Explain and apply instrumentation and detection methods",
+        "Explain and apply actual available observations and data products",
+        "Explain and apply uncertainty propagation and selection effects",
+        "Explain and apply worked interpretation of published measurements"
+      ],
+      "prerequisites": [
+        "radiation",
+        "stellar_evolution"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "theory_and_application"
+    },
+    {
+      "id": "synthesis",
+      "title": "Scientific synthesis",
+      "concepts": [
+        "comparison of published results",
+        "object specific worked problems",
+        "open questions and future observations"
+      ],
+      "theory_queries": [
+        "comparison of published results",
+        "object specific worked problems",
+        "open questions and future observations"
+      ],
+      "learning_objectives": [
+        "Explain and apply comparison of published results",
+        "Explain and apply object specific worked problems",
+        "Explain and apply open questions and future observations"
+      ],
+      "prerequisites": [
+        "stellar_evolution",
+        "observations"
+      ],
+      "object_application": "Use relevant sourced measurements or clearly labelled illustrative examples. Do not assign unmeasured properties.",
+      "role": "synthesis"
+    }
+  ]
+}

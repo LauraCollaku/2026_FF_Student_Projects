@@ -1,0 +1,465 @@
+{
+  "registry_version": "1.0.0",
+  "sources": [
+    {
+      "source_id": "magnetic_reconnection",
+      "title": "Magnetic Reconnection: Concepts and Applications",
+      "authors": "Gonzalez and Parker (eds.)",
+      "source_type": "book",
+      "pdf_page_count": 549,
+      "candidate_topics": [
+        "plasma_physics",
+        "magnetic_reconnection",
+        "mhd"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "magnetic_solar_system",
+      "title": "The Magnetic Solar System",
+      "authors": "von Kusserow and Marsch",
+      "source_type": "book",
+      "pdf_page_count": 359,
+      "candidate_topics": [
+        "solar_physics",
+        "solar_wind",
+        "magnetospheres",
+        "comets"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "dark_energy",
+      "title": "Dark Energy: Observational and Theoretical Approaches",
+      "authors": "Ruiz-Lapuente (ed.)",
+      "source_type": "book",
+      "pdf_page_count": 339,
+      "candidate_topics": [
+        "dark_energy",
+        "cosmology",
+        "supernovae"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "coles_cosmology",
+      "title": "Cosmology: The Origin and Evolution of Cosmic Structure",
+      "authors": "Coles and Lucchin",
+      "source_type": "book",
+      "pdf_page_count": 515,
+      "candidate_topics": [
+        "cosmology",
+        "general_relativity",
+        "structure_formation"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "solar_rotation",
+      "title": "Solar Rotation",
+      "authors": "Brajsa and Hanslmeier",
+      "source_type": "book",
+      "pdf_page_count": 191,
+      "candidate_topics": [
+        "solar_physics",
+        "stellar_rotation",
+        "angular_momentum"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "solar_magnetism",
+      "title": "Solar Magnetism",
+      "authors": "Hongqi Zhang",
+      "source_type": "book",
+      "pdf_page_count": 420,
+      "candidate_topics": [
+        "solar_physics",
+        "magnetism",
+        "spectroscopy",
+        "polarization",
+        "mhd"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "chaotic_solar_cycle",
+      "title": "The Chaotic Solar Cycle",
+      "authors": "Arnold Hanslmeier",
+      "source_type": "book",
+      "pdf_page_count": 228,
+      "candidate_topics": [
+        "chaos_theory",
+        "nonlinear_dynamics",
+        "solar_physics"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "solar_eruptions",
+      "title": "Eruptions on the Sun",
+      "authors": "Boris Filippov",
+      "source_type": "book",
+      "pdf_page_count": 400,
+      "candidate_topics": [
+        "solar_flares",
+        "plasma_physics",
+        "magnetic_instability"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "beginning_end",
+      "title": "The Beginning and the End of Everything",
+      "authors": "Paul Parsons",
+      "source_type": "book",
+      "pdf_page_count": 243,
+      "candidate_topics": [
+        "cosmology",
+        "early_universe",
+        "cosmic_evolution"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "morison_astronomy",
+      "title": "Introduction to Astronomy and Cosmology",
+      "authors": "Ian Morison",
+      "source_type": "book",
+      "pdf_page_count": 362,
+      "candidate_topics": [
+        "astronomy",
+        "stellar_physics",
+        "orbital_mechanics",
+        "cosmology"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "modern_cosmology",
+      "title": "Modern Cosmology, Second Edition",
+      "authors": "Dodelson and Schmidt",
+      "source_type": "book",
+      "pdf_page_count": 497,
+      "candidate_topics": [
+        "cosmology",
+        "general_relativity",
+        "dark_matter",
+        "structure_formation"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "end_of_everything",
+      "title": "The End of Everything",
+      "authors": "Katie Mack",
+      "source_type": "book",
+      "pdf_page_count": 216,
+      "candidate_topics": [
+        "cosmology",
+        "thermodynamics",
+        "ultimate_fate"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "particle_odyssey",
+      "title": "The Particle Odyssey",
+      "authors": "Close, Marten and Sutton",
+      "source_type": "book",
+      "pdf_page_count": 249,
+      "candidate_topics": [
+        "particle_physics",
+        "atomic_physics",
+        "cosmic_rays"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "astrobiology",
+      "title": "Handbook of Astrobiology",
+      "authors": "Vera M. Kolb (ed.)",
+      "source_type": "book",
+      "pdf_page_count": 867,
+      "candidate_topics": [
+        "astrobiology",
+        "astrochemistry",
+        "organic_chemistry",
+        "habitability"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "galaxy_formation",
+      "title": "Galaxy Formation and Evolution",
+      "authors": "Mo, van den Bosch and White",
+      "source_type": "book",
+      "pdf_page_count": 842,
+      "candidate_topics": [
+        "galaxies",
+        "dark_matter",
+        "stellar_populations",
+        "galactic_dynamics"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "agb_stars",
+      "title": "Asymptotic Giant Branch Stars",
+      "authors": "Habing and Olofsson (eds.)",
+      "source_type": "book",
+      "pdf_page_count": 566,
+      "candidate_topics": [
+        "stellar_evolution",
+        "stellar_mass_loss",
+        "nucleosynthesis"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "radiation_matter",
+      "title": "The Physics of Laser Radiation-Matter Interaction",
+      "authors": "Alexander Horn",
+      "source_type": "book",
+      "pdf_page_count": 434,
+      "candidate_topics": [
+        "electromagnetism",
+        "optics",
+        "radiation_matter_interaction"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "understanding_universe",
+      "title": "Understanding the Universe",
+      "authors": "Andrew Norton",
+      "source_type": "book",
+      "pdf_page_count": 252,
+      "candidate_topics": [
+        "astronomy",
+        "quantum_physics",
+        "nuclear_physics",
+        "spectroscopy"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "waves_particles_fields",
+      "title": "Waves, Particles and Fields",
+      "authors": "A. C. Fischer-Cripps",
+      "source_type": "book",
+      "pdf_page_count": 351,
+      "candidate_topics": [
+        "quantum_physics",
+        "mathematics",
+        "statistical_mechanics",
+        "radiation"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "photon_science",
+      "title": "Progress in Photon Science",
+      "authors": "Yamanouchi, Tunik and Makarov (eds.)",
+      "source_type": "book",
+      "pdf_page_count": 521,
+      "candidate_topics": [
+        "photonics",
+        "optics",
+        "experimental_physics"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "neutrino",
+      "title": "Neutrino",
+      "authors": "Frank Close",
+      "source_type": "book",
+      "pdf_page_count": 182,
+      "candidate_topics": [
+        "neutrinos",
+        "history_of_science",
+        "solar_physics"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    },
+    {
+      "source_id": "neutrino_astrophysics",
+      "title": "Neutrinos in Physics and Astrophysics",
+      "authors": "Roulet and Vissani",
+      "source_type": "book",
+      "pdf_page_count": 264,
+      "candidate_topics": [
+        "neutrinos",
+        "particle_physics",
+        "supernovae",
+        "cosmology"
+      ],
+      "reference_registered": true,
+      "full_text_available_in_local_project": false,
+      "full_text_reviewed": false,
+      "chapter_indexed": false,
+      "scientifically_verified": false,
+      "redistribution_authorized": false,
+      "license_status": "permission_not_established",
+      "educational_content_policy": "Original explanations with traceable references."
+    }
+  ],
+  "policy": {
+    "reuse_foundational_knowledge": true,
+    "require_object_specific_information": true,
+    "invent_missing_measurements": false,
+    "invent_historical_information": false,
+    "require_scientific_references": true,
+    "distinguish_theory_from_observation": true,
+    "redistribute_textbook_pdfs": false,
+    "require_scientific_review": true
+  }
+}
